@@ -243,35 +243,53 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64
-Version: 2.1
+Version: 3.1
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 376
-Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0)
-Filename: debs/com.dafeiyu.homebackring_2.1_iphoneos-arm64.deb
-Size: 31844
-MD5sum: ea6aba0742ba8637b59f4339665ad4d5
-SHA1: b4d1142178767c0dbeb579b0930e3d8f26b1e04b
-SHA256: e717c5cc9a7cfc1be6f51cd9bfb3aaa512f5dde4f28b0349704a43a3d28b4e75
-SHA512: 153197481051ffd7b4a893c638d9b35077306bf7fceea4af6ad6222c84cdbc92a60ab9ee31535edc7a67387591b777a786494130dd80fc84fb9dc20f196701f4
-Description: 碰环(环+中心)松手 = 返回上一级；按压保持原生
+Installed-Size: 372
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.dafeiyu.homebackring_3.1_iphoneos-arm64.deb
+Size: 35100
+MD5sum: 1fcab1ff4da7a67eb684611fa573817c
+SHA1: dbcf534cb885df770874db5dea7b09fc8ba269c2
+SHA256: 84cc176aa370f7a3716733d02bb3fe952306658919811006e496feca7f0b420a
+SHA512: d667a514edcfa88477a2dc7c1a04bee72f8004237b35d175cf9b67431774b0bb71f69f693aa80f2b465b230bc3655023be25474a06a113e2a7a1709fda0cbbd1
+Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
+ .
+ 适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
+ 不适用：机械式 Home 键设备（iPad 全系、iPhone 6s 及更早）没有电容覆盖检测，
+ 碰环手势物理上无法识别，装上也不会有反应；其它全面屏机型无 Home 键同样不适用。
+ .
+ 支持系统：iOS 15.0 及以上（开发与实测环境为 iPhone SE3 / iOS 16.1；iOS 15 为理论支持，未实机验证）
+ 行为：碰环松手→返回上一级（键盘弹出时先收键盘）；按压回主页、双击多任务、长按等保持系统原生。
+ 架构：dylib 双架构 arm64 + arm64e。
+ 日志：/var/mobile/Library/Preferences/com.dafeiyu.homebackring.log（可随时删除）
 Name: HomeBackRing
 Author: 大飞鱼
 
 Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64e
-Version: 2.1
+Version: 3.1
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 376
-Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0)
-Filename: debs/com.dafeiyu.homebackring_2.1_iphoneos-arm64e.deb
-Size: 31702
-MD5sum: e133850369868663612c008f5436294f
-SHA1: 1b34b07513601e1ce1b6e0d58693445280b02092
-SHA256: fc4288fa265f5eba26fd7eed225ecd9bfabc6a6c9e04a931a847827e96df4843
-SHA512: 823655af83a076993bd1cd9a31c54af7f1ae2b44e83155960946c8e7015002f836197246c296b4f9ff20156cbf5ea86826c25108ff24d8259c0b2f6b43aafe03
-Description: 碰环(环+中心)松手 = 返回上一级；按压保持原生
+Installed-Size: 372
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.dafeiyu.homebackring_3.1_iphoneos-arm64e.deb
+Size: 34940
+MD5sum: bbe5055c066d352d02fd17e804e1b8d0
+SHA1: 9d20476e2de6dcb69fdfbcd2ec8638a0f20b5380
+SHA256: ab397c61c5d2a537c1c1ef12018f16e32aa45a2ade3bd7aa4d7393365d282b9f
+SHA512: 03b1b80f15a31ef158fcdbceb45862442e850ceb9c5af47331fe5319d28082577f730ec464bfd9b06be7baa219f8d590864f558f233ad25607c3dc221617a3a0
+Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
+ .
+ 适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
+ 不适用：机械式 Home 键设备（iPad 全系、iPhone 6s 及更早）没有电容覆盖检测，
+ 碰环手势物理上无法识别，装上也不会有反应；其它全面屏机型无 Home 键同样不适用。
+ .
+ 支持系统：iOS 15.0 及以上（开发与实测环境为 iPhone SE3 / iOS 16.1；iOS 15 为理论支持，未实机验证）
+ 行为：碰环松手→返回上一级（键盘弹出时先收键盘）；按压回主页、双击多任务、长按等保持系统原生。
+ 架构：dylib 双架构 arm64 + arm64e。
+ 日志：/var/mobile/Library/Preferences/com.dafeiyu.homebackring.log（可随时删除）
 Name: HomeBackRing
 Author: 大飞鱼
 
