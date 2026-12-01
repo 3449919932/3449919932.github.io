@@ -241,6 +241,40 @@ Description: 独立插件：控制中心整体放大 1.02 倍（参数已写死�
 Name: CCScale
 Author: 大飞鱼
 
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64
+Version: 2.1
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 376
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0)
+Filename: debs/com.dafeiyu.homebackring_2.1_iphoneos-arm64.deb
+Size: 31844
+MD5sum: ea6aba0742ba8637b59f4339665ad4d5
+SHA1: b4d1142178767c0dbeb579b0930e3d8f26b1e04b
+SHA256: e717c5cc9a7cfc1be6f51cd9bfb3aaa512f5dde4f28b0349704a43a3d28b4e75
+SHA512: 153197481051ffd7b4a893c638d9b35077306bf7fceea4af6ad6222c84cdbc92a60ab9ee31535edc7a67387591b777a786494130dd80fc84fb9dc20f196701f4
+Description: 碰环(环+中心)松手 = 返回上一级；按压保持原生
+Name: HomeBackRing
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 376
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 17.0)
+Filename: debs/com.dafeiyu.homebackring_2.1_iphoneos-arm64e.deb
+Size: 31702
+MD5sum: e133850369868663612c008f5436294f
+SHA1: 1b34b07513601e1ce1b6e0d58693445280b02092
+SHA256: fc4288fa265f5eba26fd7eed225ecd9bfabc6a6c9e04a931a847827e96df4843
+SHA512: 823655af83a076993bd1cd9a31c54af7f1ae2b44e83155960946c8e7015002f836197246c296b4f9ff20156cbf5ea86826c25108ff24d8259c0b2f6b43aafe03
+Description: 碰环(环+中心)松手 = 返回上一级；按压保持原生
+Name: HomeBackRing
+Author: 大飞鱼
+
 Package: com.dafeiyu.nochevron
 Architecture: iphoneos-arm64
 Version: 1.0-3
