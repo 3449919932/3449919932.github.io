@@ -243,17 +243,17 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64
-Version: 3.15
+Version: 3.19
 Section: Tweaks
 Maintainer: 大飞鱼
 Installed-Size: 408
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.dafeiyu.homebackring_3.15_iphoneos-arm64.deb
-Size: 42136
-MD5sum: d6bed8769433b0302e7fe12c5461f7ff
-SHA1: dc5663a109a045407eb53b00b4c23b21822792b4
-SHA256: 470e958416d0940d1ea590793ba60bb1e5dcbd4e438a003c4444a760c200d955
-SHA512: 2aedf908857b0225d85d408c08b60e3fc89c34a1e6c13a26e1f6c3b29b50e5ca7aff9378b7a4f0476e16cf75de034a984c306ca919cd1d27a231d61dbd57748e
+Filename: debs/com.dafeiyu.homebackring_3.19_iphoneos-arm64.deb
+Size: 40986
+MD5sum: f2c005b359f8705ed79220539f3d65e5
+SHA1: 45c568c93ea91d4a7bd4e70a3f1f549241d2cc79
+SHA256: cdf7903e82d8bf08461625cc963d0e2b4bc8f0e129e39c96386161b78ab84748
+SHA512: 38c9f7b9feb04659e793707e5472ee3b9dbaee6cdc18b45cbb3a4831b5a5365131eab11baf2850b3b26f16293287666a1e7e1afaf188fbeb91d4f3d341456574
 Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
  .
  适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
@@ -269,17 +269,17 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64e
-Version: 3.15
+Version: 3.19
 Section: Tweaks
 Maintainer: 大飞鱼
 Installed-Size: 408
 Depends: mobilesubstrate, firmware (>= 15.0)
-Filename: debs/com.dafeiyu.homebackring_3.15_iphoneos-arm64e.deb
-Size: 41978
-MD5sum: 0312fd5ea72f476dbcc3990a505986d2
-SHA1: 96c063619e9a6156d2d25e4defd5700836f1a6e4
-SHA256: b8db8a6b1295c8dd4d6dfbae74486e9394b3e5c886fb920a2c2889aef64ef693
-SHA512: e37aafa53617047ba50dc92f0132188e188a201a5b0adcb7d4178faf1b9987cabe1ef7d8afbfe582dfae2e60e0cbdda57ff7484b23fa1156039303184e2f73ee
+Filename: debs/com.dafeiyu.homebackring_3.19_iphoneos-arm64e.deb
+Size: 40816
+MD5sum: a9c916a8f16d69de441b857398e3e7c7
+SHA1: d06d1b176dbf4681dfd796a3db888c59b59d1496
+SHA256: 2a383886ef63d67fcf530c3418055595de354ccaab5f857ba06789a0d086f083
+SHA512: 7d63d9640b50e4f1bd5ad9e79c987003320c9c45a949e1411a83798812d60fce3bb2a8d7bc1d87e9ea6ed16f438de2739e8fff8a6f5905f2b488af05476bff88
 Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
  .
  适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
