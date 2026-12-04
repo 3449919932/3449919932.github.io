@@ -293,6 +293,54 @@ Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
 Name: HomeBackRing
 Author: 大飞鱼
 
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64
+Version: 4.0.23.25
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1328
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.dafeiyu.homebackring_4.0.23.25_iphoneos-arm64.deb
+Size: 536350
+MD5sum: 142329fafed27041cddc7dd42cc4908e
+SHA1: 48a72230b19b2d2eae132950dadb09d44b438b61
+SHA256: c9320ed3ad316be6edc2e1c741587902000b0dc96193d3d4d5dc2d2f4b78eedd
+SHA512: 0cb19d297ff68a0ba957d836ba415e07db978550149f9d0f05351f6bf66f3cd1efafd04ab2489e999257eef72cb3428696814c1a180c25464178425579f888ef
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Name: HomeBackRing
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64e
+Version: 4.0.23.25
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1328
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.dafeiyu.homebackring_4.0.23.25_iphoneos-arm64e.deb
+Size: 536064
+MD5sum: b213f97a46cfcdeed1de977606c753ac
+SHA1: 690296d7b0b8659451a7ebbf38ca85cabbe39b6e
+SHA256: 40324df5873148effaa84b695749ddc2325dd1af02524a3e451f88af1cf0de13
+SHA512: 4ecd2da5438093c6121e603b73d80f4566466099b211fea7c005c17f4a75667f0501820c21873e8217ef360d5a306b04e1d2e96dc714187318b5bb688f63dd73
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Name: HomeBackRing
+Author: 大飞鱼
+
 Package: com.dafeiyu.keybar
 Architecture: iphoneos-arm64
 Version: 2.0.8
