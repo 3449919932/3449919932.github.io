@@ -295,17 +295,17 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.keybar
 Architecture: iphoneos-arm64
-Version: 2.0.6
+Version: 2.0.8
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 696
+Installed-Size: 728
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: debs/com.dafeiyu.keybar_2.0.6_iphoneos-arm64.deb
-Size: 176952
-MD5sum: 8b5f6ac855c7e736e587008b25bdad62
-SHA1: c8f5bbd1224a0ac4363e44031c409566e5f77a67
-SHA256: 555612057046c8a7fef0fc7b85fdb4bf258754f7b71ea5fda21265133a9a26bb
-SHA512: f97b7ec14a202257535ed63aa0cf91b64ea1266b649e8e1765f25ded7d39fb6ad7a81ff19941467d3b7a48ee17bf968557eb86f52de771f916b6d34c921b2d9c
+Filename: debs/com.dafeiyu.keybar_2.0.8_iphoneos-arm64.deb
+Size: 178930
+MD5sum: 2b1b5b1824e3501a393748d30767562d
+SHA1: f80be623d610740bd2e378f42c6e8c62f361958c
+SHA256: 691e4d9d076fa54a54378e6cc7040d1779d3d4b06c14ffd59ab450659f0329e6
+SHA512: c6276f52a1d372e15a0c5f688b8b4eb12df1922013d5cc5ee9f7c2bc90b7380ffdf289abb101a97f2ca929219f9670d95dd632801793faa1a5d350e0efb9aa5e
 Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
  打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
  设置 → KeyBar，或点工具条上的齿轮打开内置面板。
@@ -316,17 +316,17 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.keybar
 Architecture: iphoneos-arm64e
-Version: 2.0.6
+Version: 2.0.8
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 680
+Installed-Size: 728
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: debs/com.dafeiyu.keybar_2.0.6_iphoneos-arm64e.deb
-Size: 176634
-MD5sum: 6437ab5129cb1863e6bcede739a4c66b
-SHA1: 99a1e74f27a95f5e9a7430fe27a38e0cc93e42e2
-SHA256: 38acd90e566b3a051502d38943f3899978cb1a17831fd19787d789148bd4bcf3
-SHA512: 5bf2a2ac1d52eb6ec9b865be2bc2f4f863c0b26a11f8379b5e677b855eaeccc1b8b65ac1dc957cb6d18b78cf9a27d6f9b01211059fe80ea4716b89292170c05a
+Filename: debs/com.dafeiyu.keybar_2.0.8_iphoneos-arm64e.deb
+Size: 178722
+MD5sum: 7116051a24353444a48008caef0a4419
+SHA1: cd6350320c9bd0981a547f9f61fb1c3d84b673fb
+SHA256: c97b4e388da8e85e8849000fb6928c0f7a11144d8149656ac6be94e80ddb0440
+SHA512: b443f984409d32bca84a23131f768704bd80d3fcdadac2b5488f63a6551a4d8341dff826b7b00d2f692eee35c28bc717930980af9d7e5a73807bec88afa6e037
 Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
  打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
  设置 → KeyBar，或点工具条上的齿轮打开内置面板。
