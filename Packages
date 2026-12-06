@@ -181,17 +181,17 @@ SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bu
 
 Package: com.dafeiyu.keybar
 Architecture: iphoneos-arm64e
-Version: 2.0.22
+Version: 2.0.24
 Section: Tweaks
 Maintainer: 大飞鱼
 Installed-Size: 776
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: debs/KeyBar-2.0.22-roothide.deb
-Size: 205398
-MD5sum: 4a646613ab6712450594fc8c2d6c745f
-SHA1: bafe8dc1e752e74b3bd463b44e7e4446a52589ec
-SHA256: b0f6898ee32679b7f08941727f92c545a3d3ed38c11d8d2d27360beb76a1ca71
-SHA512: b6a3744cfe7578cdc957afd74dc41aaf55546a85a1d7d8587e8795195368e56b1738eea2b6e0e38d1e9d81015161defc6e382c2b9b8cdc48a520f4afc0f7c185
+Filename: debs/KeyBar-2.0.24-roothide (1).deb
+Size: 206976
+MD5sum: 716c5858bc7f61e799a354e73c8a4231
+SHA1: 094666ee1a595149b22f30fd1ef2186a72d8af78
+SHA256: 511dcb7594daf657c49b0ee28f20cc0fc3ddc5f03e6003a0e6786360fae60089
+SHA512: bf6aa618529251870fba57558b4c7c86fc3f003737072b208bb19c5ab3a5df61aa16a766301b6cfd12b9ec0c113d8fab39b9dfc9ecc33a23903d9e101bfea821
 Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
  打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
  设置 → KeyBar，或点工具条上的齿轮打开内置面板。
@@ -202,17 +202,17 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.keybar
 Architecture: iphoneos-arm64
-Version: 2.0.22
+Version: 2.0.24
 Section: Tweaks
 Maintainer: 大飞鱼
 Installed-Size: 776
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: debs/KeyBar-2.0.22-rootless.deb
-Size: 205654
-MD5sum: 242e4e64df9253d9c0b42fe15008857b
-SHA1: e82cca6e254f2c29b8d8dab2ba199bfa75307454
-SHA256: d27e50ebe80495ea73ed06e5a393a43cb03f46bafbbc83a0d5741a4e6bde0fd1
-SHA512: e79c7d970d5d180d0090a242bb50cc258f2eb30710a56cdc249b5d989798e2cdd1fceeb25c5240a5b53354aa0bde426dfa0461eefb1044ab3720887f5c314fb3
+Filename: debs/KeyBar-2.0.24-rootless.deb
+Size: 207202
+MD5sum: 5d2aa952a45595ef5ae64cdb67fce90e
+SHA1: cd9f119c6f3e8e4fffa0d12a88a13da69ad8a1e3
+SHA256: 26c906e6d78696af85146d6ead49aa963eaf19f9f0658f47c6ede60beb33e577
+SHA512: 37b6871ab231addad22ca7633fb5265ba20f7af58f6b0b785e9a797d6ad58fc48f2a5da17a4554a382213bc682ca540490909b077de05db39828dc8de0cf5c5b
 Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
  打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
  设置 → KeyBar，或点工具条上的齿轮打开内置面板。
