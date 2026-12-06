@@ -201,18 +201,39 @@ Name: KeyBar 键盘栏
 Author: 大飞鱼
 
 Package: com.dafeiyu.keybar
-Architecture: iphoneos-arm64
-Version: 2.0.24
+Architecture: iphoneos-arm64e
+Version: 2.0.29
 Section: Tweaks
 Maintainer: 大飞鱼
 Installed-Size: 776
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Filename: debs/KeyBar-2.0.24-rootless.deb
-Size: 207202
-MD5sum: 5d2aa952a45595ef5ae64cdb67fce90e
-SHA1: cd9f119c6f3e8e4fffa0d12a88a13da69ad8a1e3
-SHA256: 26c906e6d78696af85146d6ead49aa963eaf19f9f0658f47c6ede60beb33e577
-SHA512: 37b6871ab231addad22ca7633fb5265ba20f7af58f6b0b785e9a797d6ad58fc48f2a5da17a4554a382213bc682ca540490909b077de05db39828dc8de0cf5c5b
+Filename: debs/KeyBar-2.0.29-roothide.deb
+Size: 207378
+MD5sum: 520342f573816176f19d2776c88e9b5e
+SHA1: 4f4a78537e4c06e1af4c7b0715ab63463da704f8
+SHA256: 3bbc5c4df10466bc51bf60b8e382940fcbe6a6a2a350a6b16e71852dbee3ea61
+SHA512: 34ca3132983d4d5201f0cd1078047719ed00181d479c4e13854a30ff6b0ec8a447ef4a5e63292a0d9c5aa3122f1f8914acd9cea6c5895f9b68c7523b32208557
+Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
+ 设置 → KeyBar，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Name: KeyBar 键盘栏
+Author: 大飞鱼
+
+Package: com.dafeiyu.keybar
+Architecture: iphoneos-arm64
+Version: 2.0.29
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 776
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/KeyBar-2.0.29-rootless.deb
+Size: 207592
+MD5sum: 1299d00bdd88742e1871511f4dfda865
+SHA1: 8cb66c69a87801ff01c2ffc35893c28aea5227d5
+SHA256: 56c6033c3b1a6b0c1ad7c502cf1f30377e674d82074ff2ed3358fc4261298a43
+SHA512: 345fde772ad1a1ce65bfeb98bb1e79fa62642b96f323e5fea1b0fc9476aa345c393f5571aa5d58e579bd31656aab3d2be2724c24457f072be10e7d4ac208a0b6
 Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘贴 / 全选 / 更多。
  打字时自动隐藏，停手后回来。按钮、顺序、外观都可自定义。
  设置 → KeyBar，或点工具条上的齿轮打开内置面板。
