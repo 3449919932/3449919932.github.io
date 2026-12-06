@@ -295,17 +295,17 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64
-Version: 4.0.23.25
+Version: 4.5
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 1328
+Installed-Size: 1448
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/com.dafeiyu.homebackring_4.0.23.25_iphoneos-arm64.deb
-Size: 536350
-MD5sum: 142329fafed27041cddc7dd42cc4908e
-SHA1: 48a72230b19b2d2eae132950dadb09d44b438b61
-SHA256: c9320ed3ad316be6edc2e1c741587902000b0dc96193d3d4d5dc2d2f4b78eedd
-SHA512: 0cb19d297ff68a0ba957d836ba415e07db978550149f9d0f05351f6bf66f3cd1efafd04ab2489e999257eef72cb3428696814c1a180c25464178425579f888ef
+Filename: debs/com.dafeiyu.homebackring_4.5_iphoneos-arm64.deb
+Size: 615478
+MD5sum: 98d3769ad1571521fd6c13b1e9a4b21d
+SHA1: bdea7f8ee34e4cc5c487c0cb99eaf3f3d6497f8b
+SHA256: be244538cec1efd39f9d210e698b743adbd81d34f6d299ee06b4fc0cf989960c
+SHA512: 44d288a01157320c4cfae3504a844085456d582ebf9781fb3d2be3e8fdcd67aea6740bfb36905ca76fe61f40c493b9b28d0f730be91ba295b24d5709aefe15b1
 Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
  .
  固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
@@ -319,17 +319,17 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64e
-Version: 4.0.23.25
+Version: 4.5
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 1328
+Installed-Size: 1448
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
-Filename: debs/com.dafeiyu.homebackring_4.0.23.25_iphoneos-arm64e.deb
-Size: 536064
-MD5sum: b213f97a46cfcdeed1de977606c753ac
-SHA1: 690296d7b0b8659451a7ebbf38ca85cabbe39b6e
-SHA256: 40324df5873148effaa84b695749ddc2325dd1af02524a3e451f88af1cf0de13
-SHA512: 4ecd2da5438093c6121e603b73d80f4566466099b211fea7c005c17f4a75667f0501820c21873e8217ef360d5a306b04e1d2e96dc714187318b5bb688f63dd73
+Filename: debs/com.dafeiyu.homebackring_4.5_iphoneos-arm64e.deb
+Size: 615218
+MD5sum: d488ed0c56c9c3d3ace406e4fe41747b
+SHA1: 2e57f7a562d80c50ccc673f20aab651ea04b446e
+SHA256: 1d30de3fe42f11335858ea865070444639512c6c206a4cbc9c18dab568af6ab8
+SHA512: 95a52c5edd9e33a2d06c3a6188731a22e390deeb43c6b91c75d416b0baf3ec33f862ecfde78182cb7e1d379cf310b5731329d559740629f1cd425e755f90eaef
 Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
  .
  固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
