@@ -290,6 +290,31 @@ Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘�
 Name: KeyBar 键盘栏
 Author: 大飞鱼
 
+Package: com.aronsz26.lockscreenrestore
+Architecture: iphoneos-arm64
+Version: 1.9.7+lunar1-1
+Section: Tweaks
+Maintainer: aronsz26
+Installed-Size: 824
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), firmware (<< 17.0), preferenceloader
+Filename: debs/LockScreenRestore-1.9.7-lunar-cn-dual.deb
+Size: 146330
+MD5sum: 1f8a771a2374bc787a45b3d1bd019fb6
+SHA1: b41e307b1a60f85107ae6f56bce5955f8cd3e55e
+SHA256: 41860d732e9129cd02ff664e941723fb0cd7e20b0006ad8b35c45342a46f7d1c
+SHA512: 14f82fd91f719b7b0906f44dc8382d8a5c05eb3a8dcf3008de51b436441c9d06d2ea8a8a6e54c87526cd5e2cd98c676d4ef22afffbc6ae68d3d3fb33ca11a390
+Description: 基于 LockScreenRestore 1.9.7 的定制版：iOS 16 锁屏恢复 iOS 15 风格，并加入中文农历
+ 本次修改（1.9.7+lunar1）：
+ 1. 时钟下方日期改为「12月10日 星期四」。
+ 2. 日期下方新增农历行「丙午年冬月初二」；字号与间距参照苹果官方锁屏，农历标签并入系统日期视图，随日期的字体、颜色和动画一起变化。
+ 3. 设置页与弹窗全面简体中文，并在设置页顶部写明本次修改。
+ 4. 跨零点或切换时区时自动刷新公历与农历（明天会显示星期五），无需重新锁屏。
+ 5. 保持 arm64 + arm64e 双架构；其余功能与官方 1.9.7 一致。
+Name: LockScreenRestore
+Author: aronsz26
+SileoDepiction: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/sileo.json
+Icon: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/icon.png
+
 Package: com.dafeiyu.ccscale
 Architecture: iphoneos-arm64
 Version: 1.9-3
