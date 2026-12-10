@@ -290,6 +290,52 @@ Description: 五个图标按钮固定嵌入键盘顶行：设置 / 复制 / 粘�
 Name: KeyBar 键盘栏
 Author: 大飞鱼
 
+Package: com.dafeiyu.tapbackm
+Architecture: iphoneos-arm64
+Version: 1.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1500
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/Tapbackm_1.0_iphoneos-arm64.deb
+Size: 612700
+MD5sum: 646b11e7e4c9293e503be2cf3af8be19
+SHA1: 0ec3576b737d1ef67d7c88146f75cbdd4d048d46
+SHA256: eb4d54da15e4e635ab333f6ed2ab1b73e0697ed8f42edf1b9effe93ebfded99a
+SHA512: 98d9df35c283d94b08eb5ed11acbdaf8542d0c7547180b287cd106f8967afd119970654d96e284c4b20f8b14bc86b67728d94496d50de3dbbe688ff81f318c71
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 按压、固态 Home 轻触（实验）、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Name: Tapback-M
+Author: 大飞鱼
+
+Package: com.dafeiyu.tapbackm
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1500
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/Tapbackm_1.0_iphoneos-arm64e.deb
+Size: 612404
+MD5sum: ae25d6fb7a28bda37eae3a685683f7cc
+SHA1: f219d6ff0a3bf86aaf2f3135f50e8561f57f858c
+SHA256: 379ac6067c19f0f9e809b7fdf084818fa66e60d4ad084218502c2bd4fb188862
+SHA512: 3cc8b58f5ff10ddafd7e72a00d016421baf0c3732e642d07a6ee0badff3e55fb10e981277c8d7fdeb0c91967ed535d14b4fbaa475073b2e650b3b19aac266703
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 按压、固态 Home 轻触（实验）、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Name: Tapback-M
+Author: 大飞鱼
+
 Package: com.dafeiyu.ccscale
 Architecture: iphoneos-arm64
 Version: 1.9-3
