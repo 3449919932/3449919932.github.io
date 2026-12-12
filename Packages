@@ -315,6 +315,52 @@ Author: aronsz26
 SileoDepiction: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/sileo.json
 Icon: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/icon.png
 
+Package: com.dafeiyu.tapbackm
+Architecture: iphoneos-arm64
+Version: 1.1.3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1732
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/Tapbackm_1.1.3_iphoneos-arm64.deb
+Size: 720304
+MD5sum: eab4c7ff24e33cae9a9896318bc9a9a5
+SHA1: f3fd849256baf859a49cb4f61af8fa64fede1fc0
+SHA256: 4ad7853db5e17d521700d7dbe476f8798f0c3a64e6d7f30a18de4960c35a3849
+SHA512: 8d48035ce9f092201f15f12fc025d5f6945aa83b1daaa47c4d1fc301bc8ab6ba85f13fa02474d0a8632e061155166c94230644bf3c4d7304cdd2bbf6c1474763
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 轻触/按压、固态 Home 碰环轻触、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Name: Tapback-M
+Author: 大飞鱼
+
+Package: com.dafeiyu.tapbackm
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1732
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/Tapbackm_1.1.3_iphoneos-arm64e.deb
+Size: 719938
+MD5sum: d67f249f752b90e62158a7ae3a5df309
+SHA1: 53fdc4ec07c4a3d2fa088f91bce0b8cd771d49cf
+SHA256: 8082cc7de3e61738f0cf8d3039a10965d66dce8f6cfa881bd33aaef6226c789f
+SHA512: 8ae17e7e29c28d42ed43622c05722b4cc6e84d2e1e4d02710a0eee9cf4850c7211cb8b144cd3a53c2d930fc8847f3dd6c54db680b4701b83b55d7abd030b4856
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 轻触/按压、固态 Home 碰环轻触、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Name: Tapback-M
+Author: 大飞鱼
+
 Package: com.dafeiyu.ccscale
 Architecture: iphoneos-arm64
 Version: 1.9-3
