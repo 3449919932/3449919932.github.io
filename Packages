@@ -414,19 +414,19 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.keyrail
 Architecture: iphoneos-arm64
-Version: 2.1.3
+Version: 2.1.5
 Section: Tweaks
 Maintainer: 大飞鱼
 Installed-Size: 864
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
 Conflicts: com.dafeiyu.keybar
 Replaces: com.dafeiyu.keybar
-Filename: debs/com.dafeiyu.keyrail_2.1.3_iphoneos-arm64.deb
-Size: 246674
-MD5sum: 03a749f8da99cd2ed07b497ccce2c54a
-SHA1: fcf0e8ac5ad0e334b9465c7833324bddced6a7cf
-SHA256: 14fb4526ddd27b3a43dd5a48d9ad9dac7d5c1f64fcd966d8568cde0e3ecf83d8
-SHA512: 8c149866d2911c22c1fd134d4f9689089dc3909c932b7858d886bdc6671160e218ad23054b1e66b7862aeeb400a0f10d101d6500afaa6d0b5c83d2be0b9fc94a
+Filename: debs/com.dafeiyu.keyrail_2.1.5_iphoneos-arm64.deb
+Size: 246632
+MD5sum: 1f02dad0dc47e81e3ec7aa30ba3db2f2
+SHA1: 33e07d286515889784db4a5690145447a8122337
+SHA256: 64ec713b35b0241635285af6946f0e3ca4af89a8ddecf02a4f7b695246aa06bf
+SHA512: 664281a7d945e6ccf55076bb09d4880bca817c6e791ffcfa8f3c2dc4262103dcf66e9a39bca38b6d87fc065d4abf1bcdcd375580cd3a245e428408ac69d58871
 Description: 五个图标按钮作为键盘上方的独立工具栏：设置 / 复制 / 粘贴 / 全选 / 更多。
  九键、26 键中文、26 键英文统一布局；键盘预留高度，不遮挡候选词和输入框。
  按钮、顺序、外观都可自定义。
@@ -438,19 +438,19 @@ Author: 大飞鱼
 
 Package: com.dafeiyu.keyrail
 Architecture: iphoneos-arm64e
-Version: 2.1.3
+Version: 2.1.5
 Section: Tweaks
 Maintainer: 大飞鱼
 Installed-Size: 864
 Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
 Conflicts: com.dafeiyu.keybar
 Replaces: com.dafeiyu.keybar
-Filename: debs/com.dafeiyu.keyrail_2.1.3_iphoneos-arm64e.deb
-Size: 246454
-MD5sum: 54f09e32230700950505133beee518f8
-SHA1: c0ff49fed691510f052200cee560d4d5d102bc1f
-SHA256: 95e580120149fbb1aa8ed3b9a334fb4948efc2aaa0c31728c5cfb370ff9672db
-SHA512: b92d341628b399bcec30ed753cb356691fa4102d55e3d67ab2b63f93f477a5b6faf7835096d96b0641635d2fe8e78a1dbdd46441d1cb3436320a29a0812323e2
+Filename: debs/com.dafeiyu.keyrail_2.1.5_iphoneos-arm64e.deb
+Size: 246406
+MD5sum: a7458939d4f690a250e15173013db196
+SHA1: ffdededda3146570a4632d003ffe1c442102b2b9
+SHA256: dcd72b09e2882670959fe489ac5fabeb8628ad412ac4474f0638fbbd071b3294
+SHA512: bf1b46570f093238b8106ca29d580dbc5d36ba18658cb0a47b9b7e1619e1cf9e61840f5d78b69f82f5977d1495e49eae2180117accf2f537235a8143b60cd8c6
 Description: 五个图标按钮作为键盘上方的独立工具栏：设置 / 复制 / 粘贴 / 全选 / 更多。
  九键、26 键中文、26 键英文统一布局；键盘预留高度，不遮挡候选词和输入框。
  按钮、顺序、外观都可自定义。
