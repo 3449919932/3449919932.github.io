@@ -422,11 +422,11 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.
 Conflicts: com.dafeiyu.keybar
 Replaces: com.dafeiyu.keybar
 Filename: debs/com.dafeiyu.keyrail_2.1.3_iphoneos-arm64.deb
-Size: 246692
-MD5sum: 1ae326aab886a07c5056108c60aa9cf2
-SHA1: a611f881c10371b13b91e1a476ffc99829eb2037
-SHA256: b0b71c26997861ec8c4a6ba5c2712d62205532a066273a1bd2a08c5a4f9a230c
-SHA512: c1108baf800e17529eb0e77c2518654678f8377258ca4c1d3a12569166cd5b4bec12ca2c21a049612508d5b932ec8682feeaa398143e410a01c0ae15813a06ba
+Size: 246674
+MD5sum: 03a749f8da99cd2ed07b497ccce2c54a
+SHA1: fcf0e8ac5ad0e334b9465c7833324bddced6a7cf
+SHA256: 14fb4526ddd27b3a43dd5a48d9ad9dac7d5c1f64fcd966d8568cde0e3ecf83d8
+SHA512: 8c149866d2911c22c1fd134d4f9689089dc3909c932b7858d886bdc6671160e218ad23054b1e66b7862aeeb400a0f10d101d6500afaa6d0b5c83d2be0b9fc94a
 Description: 五个图标按钮作为键盘上方的独立工具栏：设置 / 复制 / 粘贴 / 全选 / 更多。
  九键、26 键中文、26 键英文统一布局；键盘预留高度，不遮挡候选词和输入框。
  按钮、顺序、外观都可自定义。
@@ -446,11 +446,11 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.
 Conflicts: com.dafeiyu.keybar
 Replaces: com.dafeiyu.keybar
 Filename: debs/com.dafeiyu.keyrail_2.1.3_iphoneos-arm64e.deb
-Size: 246472
-MD5sum: 521289fb09dc1a027087f4700c57fd98
-SHA1: 10110148d14382ef3766cdb7185f636ad9fb69b3
-SHA256: c72e6ef7212e3b59e02a0ec859c11c5e6b8fd707ae88799dd14f1edb9520bf45
-SHA512: 26ff121121ac8e4a1dc090e313b0b18ef637d4ee3a8afb97c9ea117e9faee3aa1421ffc5379f7c989d5d54114b0db63c7ac3ad2786e8554ca20ee799ad0ab754
+Size: 246454
+MD5sum: 54f09e32230700950505133beee518f8
+SHA1: c0ff49fed691510f052200cee560d4d5d102bc1f
+SHA256: 95e580120149fbb1aa8ed3b9a334fb4948efc2aaa0c31728c5cfb370ff9672db
+SHA512: b92d341628b399bcec30ed753cb356691fa4102d55e3d67ab2b63f93f477a5b6faf7835096d96b0641635d2fe8e78a1dbdd46441d1cb3436320a29a0812323e2
 Description: 五个图标按钮作为键盘上方的独立工具栏：设置 / 复制 / 粘贴 / 全选 / 更多。
  九键、26 键中文、26 键英文统一布局；键盘预留高度，不遮挡候选词和输入框。
  按钮、顺序、外观都可自定义。
