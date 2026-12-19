@@ -9,8 +9,8 @@ Description: Krabs Repo
 Support: https://3449919932.github.io/
 Icon: https://3449919932.github.io/CydiaIcon.png
 MD5Sum:
- 510568de83b386089ceb9b99bdcc0b1f  32751 Packages
- cdd795f7635ee1e9fbd9ee7fd5d97e2d  10325 Packages.gz
+ 55d85d8444c42bdf93ac485752acd23c  32751 Packages
+ e3e30970f21f64d5634d6962f937d5ee  10348 Packages.gz
 SHA256:
- e4025ced7a9728058f290867d6e4ce0f384ee4de8d32de6ea0237e77830d15cd  32751 Packages
- 75cdd61bbfcc59cfc41d2ca1ef1df6c77f3eccb3111886bed049053de4b3d2ee  10325 Packages.gz
+ f32f3dc2890fcefade9e865312b8dc6b535b02bd632c5462dad9e41d87a67458  32751 Packages
+ 2ba2e5e7a450e952ada13246ac2856c4feafeb48028810fefb5d54ff3df6772d  10348 Packages.gz
