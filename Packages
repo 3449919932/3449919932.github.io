@@ -179,6 +179,46 @@ Author: evgeniy558
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
 SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
 
+Package: com.user.freestatusbar
+Architecture: iphoneos-arm64
+Version: 3.2.21
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 264
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Filename: debs/FreeStatusBar_3.2.21_iphoneos-arm64.deb
+Size: 62740
+MD5sum: 22934a64aaf82d8ba3627b0c77c7c8a5
+SHA1: dc076c1f03b930c81518e0220bd5291e5073d314
+SHA256: 98a0a7d1ec0d75d0ae85db6316ddb49f2fab90170d41d5f934eaa751f807e584
+SHA512: 13a12a4851d64a5026ed47c6ec8dab1c9fbe12067d32431a0d93e1fb9358ee800ef17201194e552bd80f9e7623331013709fbf276ef5dfedf8caabe7f5eafdfa
+Description: 状态栏自定义（作者：大飞鱼）
+ 支持自定义时间格式、秒数、24 小时制，农历、星期、公历日期，运营商文字，
+ 系统天气与实时网速，逐项隐藏状态栏图标，以及时间字号与颜色。
+ 设置修改即时生效，适配 rootless 与 RootHide，仅注入 SpringBoard。
+Name: 自由状态栏
+Author: 大飞鱼
+
+Package: com.user.freestatusbar
+Architecture: iphoneos-arm64e
+Version: 3.2.21
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 264
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Filename: debs/FreeStatusBar_3.2.21_iphoneos-arm64e.deb
+Size: 63094
+MD5sum: 05d35a918207c6a75c5f47acfebd6031
+SHA1: 5d54bedbde960eae088d15f66665d69e136fb27b
+SHA256: 029b9f9c9c57bf5668d3220e3c5a0059da2ccedf48a913b2e94de291e906f6a8
+SHA512: 465cbfcbb7c58d61a7b2991ea7ecdcfa7bcce4a2a8f9c56971b494a2a5acfb2b879ea3a856f5949d1bf16e427ff8e31de0e62e9ecbd43f037fca437e3a904c08
+Description: 状态栏自定义（作者：大飞鱼）
+ 支持自定义时间格式、秒数、24 小时制，农历、星期、公历日期，运营商文字，
+ 系统天气与实时网速，逐项隐藏状态栏图标，以及时间字号与颜色。
+ 设置修改即时生效，适配 rootless 与 RootHide，仅注入 SpringBoard。
+Name: 自由状态栏
+Author: 大飞鱼
+
 Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64e
 Version: 4.5.2
@@ -496,24 +536,22 @@ Tag: compatible_min::ios16.0
 Name: NoChevron
 Author: 大飞鱼
 
-Package: com.llld.fugap
+Package: com.vflow.tweak
 Architecture: iphoneos-arm64
-Version: 2.2.4-1
-Priority: optional
+Version: 4.14.0
 Section: Tweaks
-Maintainer: 来了老弟 (repack fix)
-Installed-Size: 584
-Depends: mobilesubstrate | ellekit
-Filename: debs/控制中心间距调整.deb
-Size: 143564
-MD5sum: b17bf7ddbc6e7e0082e3b56de4b0f3d4
-SHA1: 685c1db62bb3a340ca156f4c01559401998f3787
-SHA256: b97ebc0483989790a24b21e7441f4c6754dc7593b9d5ba6e651ded47271099eb
-SHA512: 83a278e9a285fd814919f5c7a7f62221bd41dd64e16650d3f345be39df2e4038c75e58125689a37aa32d213f680b64fd3b9eb7178b98193f52574628e042e40a
-Description: 调节控制中心空白部分以及隐藏状态栏（rootless / Dopamine / iOS16 修复版）
- 修正：去掉对 libcolorpicker 的硬依赖，避免 dylib 加载失败导致插件完全无效果。
-Author: smokin1337
-Name: FUGap控制中心间距-rootless
+Maintainer: 大飞鱼
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_4.14.0_iphoneos-arm64.deb
+Size: 31906
+MD5sum: cc4d2210fe0b324928d5bd2b5a5999ab
+SHA1: 4001cc43c960f5a343783f74eb7c80081abb759e
+SHA256: d12008d9eb171aa333a48840d71daf461aee6bb81020a888cd5e213627f63b32
+SHA512: 726507e24c839ba3c42dd466bc021f04daa861918e5463e847d9912ff3445d4add25b21bc45734bc40602ba7ed5e1b92001bde4f660e445b0b028e80bce06b80
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白、Home 键或清后台时整个后台页面瞬间消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
 
 Package: com.vflow.tweak
 Architecture: iphoneos-arm64e
@@ -532,20 +570,22 @@ Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad �
 Name: 双排后台
 Author: 大飞鱼
 
-Package: com.vflow.tweak
+Package: com.llld.fugap
 Architecture: iphoneos-arm64
-Version: 4.14.0
+Version: 2.2.4-1
+Priority: optional
 Section: Tweaks
-Maintainer: 大飞鱼
-Installed-Size: 136
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
-Filename: debs/com.vflow.tweak_4.14.0_iphoneos-arm64.deb
-Size: 31906
-MD5sum: cc4d2210fe0b324928d5bd2b5a5999ab
-SHA1: 4001cc43c960f5a343783f74eb7c80081abb759e
-SHA256: d12008d9eb171aa333a48840d71daf461aee6bb81020a888cd5e213627f63b32
-SHA512: 726507e24c839ba3c42dd466bc021f04daa861918e5463e847d9912ff3445d4add25b21bc45734bc40602ba7ed5e1b92001bde4f660e445b0b028e80bce06b80
-Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白、Home 键或清后台时整个后台页面瞬间消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
-Name: 双排后台
-Author: 大飞鱼
+Maintainer: 来了老弟 (repack fix)
+Installed-Size: 584
+Depends: mobilesubstrate | ellekit
+Filename: debs/控制中心间距调整.deb
+Size: 143564
+MD5sum: b17bf7ddbc6e7e0082e3b56de4b0f3d4
+SHA1: 685c1db62bb3a340ca156f4c01559401998f3787
+SHA256: b97ebc0483989790a24b21e7441f4c6754dc7593b9d5ba6e651ded47271099eb
+SHA512: 83a278e9a285fd814919f5c7a7f62221bd41dd64e16650d3f345be39df2e4038c75e58125689a37aa32d213f680b64fd3b9eb7178b98193f52574628e042e40a
+Description: 调节控制中心空白部分以及隐藏状态栏（rootless / Dopamine / iOS16 修复版）
+ 修正：去掉对 libcolorpicker 的硬依赖，避免 dylib 加载失败导致插件完全无效果。
+Author: smokin1337
+Name: FUGap控制中心间距-rootless
 
