@@ -1,71 +1,841 @@
-Package: com.airbridge.paste
-Name: AirBridge 隔空快传（影根 roothide）
-Description: AirBridge 全家桶（影根 roothide）：桌面 App（含「已收到」二级页、一键清除/多选删除）+ SpringBoard 剪贴板助手（后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对信息、文件通知）。同包名另有无根 rootless（iphoneos-arm64）版本，Sileo 会按设备架构自动只显示对应版本。
-Maintainer: AirBridge
-Author: AirBridge
+Package: com.airbridge.paste.roothide
+Architecture: iphoneos-arm64e
+Version: 2.0.10-1
 Section: Tweaks
+Maintainer: AirBridge
+Installed-Size: 172
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate
+Filename: debs/AirBridge-allinone-roothide_2.0.10_iphoneos-arm64e.deb
+Size: 179256
+MD5sum: 2a44e3015a0cb4f46b9929804bea58ae
+SHA1: e70753f92832265e71264dd49112533429c0906a
+SHA256: e93abd652e1ae5cf97c7e29ecbbf7fe93ce034edd4d394184ab6f53be4c862cb
+SHA512: a3e8ecdb62afc670212cf4eb0489881b269663952e0671f656bed007152b3db1b29b1a7658953988c1a91814823e466643354ac2f1bdafc54d6a071334b763b9
+Description: AirBridge 全家桶（roothide）：桌面 App（含「已收到」二级页、一键清除/多选删除）+ SpringBoard 剪贴板助手（后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对信息、文件通知）。
+Name: AirBridge 隔空快传（含 App·roothide）
+Author: AirBridge
+
+Package: com.airbridge.paste
+Architecture: iphoneos-arm64e
+Version: 2.0.11-1
+Section: Tweaks
+Maintainer: AirBridge
+Installed-Size: 172
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate
 Conflicts: com.airbridge.paste.roothide, com.airbridge.paste.helper, com.airbridge.paste.helper.roothide
 Replaces: com.airbridge.paste.roothide, com.airbridge.paste.helper, com.airbridge.paste.helper.roothide
-Architecture: iphoneos-arm64e
-Version: 2.0.11-1
 Filename: debs/AirBridge-allinone-roothide_2.0.11_iphoneos-arm64e.deb
 Size: 179352
 MD5sum: e0b4e3b7034591fa30968ec9db063e84
 SHA1: 043481f4cd86c5f9f2284954a9482992b19b855e
 SHA256: 849f9162b46cba612267b631fa5b4a46d231f2793ffe1ac69c0ac1aad8f095c3
-Installed-Size: 175
+SHA512: 689f3d2555202c4cb2e91b2de053766574f0f52bc11eb9cb20c192fecc701dbfa1a81f109f14f614de6873dbad39b253da3b75e97715b8bff4857121f9c41a3d
+Description: AirBridge 全家桶（影根 roothide）：桌面 App（含「已收到」二级页、一键清除/多选删除）+ SpringBoard 剪贴板助手（后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对信息、文件通知）。同包名另有无根 rootless（iphoneos-arm64）版本，Sileo 会按设备架构自动只显示对应版本。
+Name: AirBridge 隔空快传（影根 roothide）
+Author: AirBridge
 
 Package: com.airbridge.paste
-Name: AirBridge 隔空快传（无根 rootless）
-Description: AirBridge 全家桶（无根 rootless，适用于 Dopamine rootless / Serotonin）：桌面 App（含「已收到」二级页、一键清除/多选删除）+ SpringBoard 剪贴板助手（后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对信息、文件通知）。同包名另有影根 roothide（iphoneos-arm64e）版本，Sileo 会按设备架构自动只显示对应版本。
-Maintainer: AirBridge
-Author: AirBridge
+Architecture: iphoneos-arm64
+Version: 2.0.10-1
 Section: Tweaks
+Maintainer: AirBridge
+Installed-Size: 172
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate
+Filename: debs/AirBridge-allinone-rootless_2.0.10_iphoneos-arm64.deb
+Size: 179332
+MD5sum: d43cdcda909c8f8f500396fc0f1c8e8b
+SHA1: 257a427ffbfdc061c04b40c4a3f80361950a3860
+SHA256: 21f6e39cb57f6b521196ad1c68f8ef392d7ae4a5fa81f5dfbb445e51dcaefe04
+SHA512: a8741c9dc8ce42d0d09e91a90ba7982405b780b7407f63b517337c3801169d9833345437fdbb34b0679760270f9bd81ea7af51ab5c6797746b9c5fbdf2372287
+Description: AirBridge 全家桶（rootless）：桌面 App（含「已收到」二级页、一键清除/多选删除）+ SpringBoard 剪贴板助手（后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对信息、文件通知）。
+Name: AirBridge 隔空快传（含 App·rootless）
+Author: AirBridge
+
+Package: com.airbridge.paste
+Architecture: iphoneos-arm64
+Version: 2.0.11-1
+Section: Tweaks
+Maintainer: AirBridge
+Installed-Size: 172
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate
 Conflicts: com.airbridge.paste.roothide, com.airbridge.paste.helper, com.airbridge.paste.helper.roothide
 Replaces: com.airbridge.paste.roothide, com.airbridge.paste.helper, com.airbridge.paste.helper.roothide
-Architecture: iphoneos-arm64
-Version: 2.0.11-1
 Filename: debs/AirBridge-allinone-rootless_2.0.11_iphoneos-arm64.deb
 Size: 179478
 MD5sum: c6b502e1687daa3c78fad5aac5beadee
 SHA1: d3389e688240b3301d26b0cf9b405a806b583c06
 SHA256: ce7b9afce68bf7cd70f307c7736f6a822d606442a2609380b39362c93682be4a
-Installed-Size: 175
+SHA512: 6e3408fabec72d9771e7c334412f234adcfd9677ef39ba7ecac35cc47f61a42837a6e86a1e789f04b05e9f93925e8abb057faeb496ba0879d8821385adb813f7
+Description: AirBridge 全家桶（无根 rootless，适用于 Dopamine rootless / Serotonin）：桌面 App（含「已收到」二级页、一键清除/多选删除）+ SpringBoard 剪贴板助手（后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对信息、文件通知）。同包名另有影根 roothide（iphoneos-arm64e）版本，Sileo 会按设备架构自动只显示对应版本。
+Name: AirBridge 隔空快传（无根 rootless）
+Author: AirBridge
+
+Package: com.airbridge.paste.helper.roothide
+Architecture: iphoneos-arm64e
+Version: 2.0.10-1
+Section: Tweaks
+Maintainer: AirBridge
+Installed-Size: 172
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate
+Conflicts: com.airbridge.paste.roothide
+Replaces: com.airbridge.paste.roothide
+Filename: debs/AirBridge-helper-roothide_2.0.10_iphoneos-arm64e.deb
+Size: 19810
+MD5sum: a883da504f4f08ebc756f4a27e5629df
+SHA1: 85029443bf33a150c3cc3c7f64c77227f741414e
+SHA256: 9b91002161c9673c8b21ca753bc5a96ebb11f37ec7fcc74fe2b74f78fef79056
+SHA512: 8b76a149452cace00550dce8c0939890fadb6db7ce05c24d294a4655e8442a3e50565f331ebbd4b6f126fc5eb2937f79d0a6bd8329cc29f6fe0a74bb85ab1bf7
+Description: AirBridge 越狱助手（roothide，仅 SpringBoard 插件，不含桌面 App）：后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对、接收文件写入 文件 App 的 iCloud Drive/下载。桌面 App 请用 TrollStore 安装 AirBridge-iOS.ipa（装好后 文件 App → 我的 iPhone → AirBridge → Downloads 原生可见）。
+Name: AirBridge 剪贴板助手（仅助手·不含 App·roothide）
+Author: AirBridge
 
 Package: com.airbridge.paste.helper
-Name: AirBridge 助手（仅助手·影根 roothide）
-Description: AirBridge 越狱助手（影根 roothide，仅 SpringBoard 插件，不含桌面 App）：后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对、接收文件写入 文件 App 的 iCloud Drive/下载。桌面 App 请用 TrollStore 安装 AirBridge-iOS.ipa（装好后 文件 App → 我的 iPhone → AirBridge → Downloads 原生可见）。同包名另有无根 rootless（iphoneos-arm64）版本，Sileo 按设备架构只显示对应版本。
-Maintainer: AirBridge
-Author: AirBridge
+Architecture: iphoneos-arm64e
+Version: 2.0.11-1
 Section: Tweaks
+Maintainer: AirBridge
+Installed-Size: 172
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate
 Conflicts: com.airbridge.paste, com.airbridge.paste.roothide, com.airbridge.paste.helper.roothide
 Replaces: com.airbridge.paste, com.airbridge.paste.roothide, com.airbridge.paste.helper.roothide
-Architecture: iphoneos-arm64e
-Version: 2.0.11-1
 Filename: debs/AirBridge-helper-roothide_2.0.11_iphoneos-arm64e.deb
 Size: 19880
 MD5sum: 4da5dba9ddb57c231c6aa614c6015899
 SHA1: 7e36d60b89ce39f9800f82d236eeeb95379d1129
 SHA256: e714a5c4f386ebcf1ab94873910bac26893ac2b4291bce46649532cf847ac010
-Installed-Size: 19
+SHA512: 0039851d3166f9b15ccb9d2f42d715d10eeea7c3a7711b11ef429434b49b5d3540e147afae5cbedf00d8fdae0a19ded9e35bdd8aab8eb446eed5adc4cdaf5d12
+Description: AirBridge 越狱助手（影根 roothide，仅 SpringBoard 插件，不含桌面 App）：后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对、接收文件写入 文件 App 的 iCloud Drive/下载。桌面 App 请用 TrollStore 安装 AirBridge-iOS.ipa（装好后 文件 App → 我的 iPhone → AirBridge → Downloads 原生可见）。同包名另有无根 rootless（iphoneos-arm64）版本，Sileo 按设备架构只显示对应版本。
+Name: AirBridge 助手（仅助手·影根 roothide）
+Author: AirBridge
 
 Package: com.airbridge.paste.helper
-Name: AirBridge 助手（仅助手·无根 rootless）
-Description: AirBridge 越狱助手（无根 rootless，仅 SpringBoard 插件，不含桌面 App）：后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对、接收文件写入 文件 App 的 iCloud Drive/下载。桌面 App 请用 TrollStore 安装 AirBridge-iOS.ipa（装好后 文件 App → 我的 iPhone → AirBridge → Downloads 原生可见）。同包名另有影根 roothide（iphoneos-arm64e）版本，Sileo 按设备架构只显示对应版本。
-Maintainer: AirBridge
-Author: AirBridge
+Architecture: iphoneos-arm64
+Version: 2.0.10-1
 Section: Tweaks
+Maintainer: AirBridge
+Installed-Size: 172
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate
+Conflicts: com.airbridge.paste
+Replaces: com.airbridge.paste
+Filename: debs/AirBridge-helper-rootless_2.0.10_iphoneos-arm64.deb
+Size: 19918
+MD5sum: 277ec348f5f2dd7c56b726a17abbfafa
+SHA1: 05e91642216a7f9393ba6a53af428635aad88e2f
+SHA256: 71fc36e698e14fa4b34cfa55e7989e466a78247de048d45f0bc4a91eefcf97a1
+SHA512: c50da363801f8f269cfc4c13178706958be4b27b0fabe7e778dcdfd170600f1264e7829c04913341593c65cacf7456d83eded3f0c75354165e9b75d099c84d78
+Description: AirBridge 越狱助手（rootless，仅 SpringBoard 插件，不含桌面 App）：后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对、接收文件写入 文件 App 的 iCloud Drive/下载。桌面 App 请用 TrollStore 安装 AirBridge-iOS.ipa（装好后 文件 App → 我的 iPhone → AirBridge → Downloads 原生可见）。
+Name: AirBridge 剪贴板助手（仅助手·不含 App·rootless）
+Author: AirBridge
+
+Package: com.airbridge.paste.helper
+Architecture: iphoneos-arm64
+Version: 2.0.11-1
+Section: Tweaks
+Maintainer: AirBridge
+Installed-Size: 172
 Depends: firmware (>= 15.0), ellekit | mobilesubstrate
 Conflicts: com.airbridge.paste, com.airbridge.paste.roothide, com.airbridge.paste.helper.roothide
 Replaces: com.airbridge.paste, com.airbridge.paste.roothide, com.airbridge.paste.helper.roothide
-Architecture: iphoneos-arm64
-Version: 2.0.11-1
 Filename: debs/AirBridge-helper-rootless_2.0.11_iphoneos-arm64.deb
 Size: 20002
 MD5sum: f63c82448670f40b03a52859f644cfc6
 SHA1: 7205ddd95b5b9823f48954d891ce805affb06aa4
 SHA256: 15eda083a20a6cf0cf172c554541426cd5189a9df949edec9a448aaf92ea22a3
-Installed-Size: 19
+SHA512: 40e6b6721fff40cdaac71c98d397d06abfa90bdaadce05b4cb2cfc7d29f101589ee56dbccaa962f187a23694f7565b2d162fd2911fe939fbc9be7663b5913eae
+Description: AirBridge 越狱助手（无根 rootless，仅 SpringBoard 插件，不含桌面 App）：后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对、接收文件写入 文件 App 的 iCloud Drive/下载。桌面 App 请用 TrollStore 安装 AirBridge-iOS.ipa（装好后 文件 App → 我的 iPhone → AirBridge → Downloads 原生可见）。同包名另有影根 roothide（iphoneos-arm64e）版本，Sileo 按设备架构只显示对应版本。
+Name: AirBridge 助手（仅助手·无根 rootless）
+Author: AirBridge
+
+Package: com.evgeniy558.controlcenter18
+Architecture: iphoneos-arm64e
+Version: 3.0-beta+ccborderpower.14+shift22
+Section: Tweaks
+Maintainer: evgeniy558
+Installed-Size: 34537
+Pre-Depends: rootless-compat (>= 0.9)
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
+Filename: debs/ControlCenter18-3.0_dafeiyu_-roothide.deb
+Size: 16334116
+MD5sum: d1a6037bfef03bd31d33d428d68f265d
+SHA1: 9c6f1928291a8742602095579262b541424eb013
+SHA256: f1ccc72d6b696204a611fbf204129a7fa84dcd0c320d5cf4f01b668c10fe9c91
+SHA512: 2643c87e3ac51c2509095d97d033abaf02a06a1104521c032d1392e9dc768a0b4e9b37d2e9b1f4b1a346b1ca26cbad708af04741b59c461a72c900ba810b5d60
+Description: The full iOS 18 Control Center for iOS 16 and 17 (iPhone only).
+ ControlCenter18 brings the full iOS 18 Control Center to iOS 16 and 17. It's not a theme or a reskin: modules, pages and gestures work the same way they do on iOS 18.
+ .
+ iPhone only. iPad is not supported.
+ .
+ Pages and Customizable Modules
+ Control Center is no longer limited to a single page. Add as many pages as you like and move between them with a swipe or with the indicator on the side. Every module is customizable: change the size of any module to 1×1, 1×2 or 2×2. Some modules, such as the player, can be resized even more flexibly.
+ .
+ Editing Right in Control Center
+ Tap "+" in the top-left corner of the screen or press and hold an empty spot to enter edit mode. Move modules or remove the ones you don't need right in Control Center, with no need to open Settings.
+ .
+ Connectivity Module
+ Wi-Fi, Bluetooth, AirDrop, Cellular Data, Personal Hotspot, VPN and Airplane Mode are all together in the new Connectivity module. Open the module to see all of its buttons as a list.
+ .
+ Player
+ The player module now shows the album artwork, with a soft glow around it that matches the colors of the song that's playing, just like on iOS 18.
+ .
+ Everything Else
+ Focus, Flashlight, Timer, Calculator, Camera, Code Scanner, Silent Mode, Hearing and other system modules are redrawn in the iOS 18 style. Shortcut and Open App controls are included too, and Settings › Control Center looks like it does on iOS 18, including "Reset Control Center".
+ .
+ Settings
+ You'll find the tweak in Settings › ControlCenter18. It's turned off after installation, so turn it on and respring. There you can also save your layout as a preset to import later, and if SpringBoard ever crashes, send us the crash log in one tap (logs are kept for 3 days).
+ .
+ Before You Start
+ Turn off other tweaks that change Control Center: themes, module styles and custom layouts. ControlCenter18 draws the whole Control Center itself, so they will conflict.
+ .
+ This is a beta. If something doesn't work, send us the crash log from the settings and we'll fix it.
+ .
+ ControlCenter18 переносит полноценный пункт управления из iOS 18 на iOS 16 и 17. Это не тема и не перерисовка: модули, страницы и жесты работают так же, как на iOS 18.
+ .
+ Только iPhone. iPad не поддерживается.
+ .
+ Страницы и настраиваемые модули
+ Пункт управления больше не ограничен одной страницей. Добавляйте сколько угодно страниц и удобно переключайтесь между ними свайпами или с помощью индикатора сбоку. Каждый модуль настраивается: у любого модуля можно изменить размер на 1×1, 1×2 или 2×2. А у некоторых модулей, например у плеера, размер настраивается ещё гибче.
+ .
+ Редактирование прямо в шторке
+ Нажмите «+» в левом верхнем углу экрана или зажмите свободное место, чтобы войти в режим редактирования. Перемещайте модули и убирайте ненужные прямо в пункте управления — заходить для этого в настройки не нужно.
+ .
+ Модуль связи
+ Wi-Fi, Bluetooth, AirDrop, сотовые данные, режим модема, VPN и авиарежим собраны в новом модуле связи. Откройте модуль, чтобы увидеть все его кнопки в виде списка.
+ .
+ Плеер
+ Модуль плеера теперь показывает обложку, а вокруг неё — лёгкое свечение в цвет проигрываемой песни, точно так же, как на iOS 18.
+ .
+ Всё остальное
+ Фокусирование, фонарик, таймер, калькулятор, камера, сканер кода, бесшумный режим, слух и другие системные модули перерисованы в стиле iOS 18. Есть и элементы управления «Быстрая команда» и «Открыть приложение», а раздел «Настройки» › «Пункт управления» выглядит так же, как в iOS 18, вместе с кнопкой «Сбросить пункт управления».
+ .
+ Настройки
+ Твик находится в разделе «Настройки» › «ControlCenter18». После установки он выключен — включите его и сделайте респринг. Там же можно сохранить пресет, импортировать, а ещё отправить нам крашлог.
+ .
+ Перед началом
+ Отключите другие твики, которые меняют пункт управления: темы, стили модулей и собственные раскладки. ControlCenter18 сам рисует весь пункт управления, поэтому они будут конфликтовать.
+ .
+ Это бета-версия. Если что-то не работает, отправьте нам крашлог из настроек, и мы всё исправим.
+ .
+ .
+ Repo: https://repo.ya-ebal.mom
+ .
+ Local RootHide modification: hold the power button to open the eight-item
+ CCBorder menu, slide to select, and release to perform the action.
+ Native UIKit menu with 225-point menu and list measurement.
+ Adaptive system ultra-thin material, native labels and animation.
+ Original button press effect with native highlight completion adapter.
+ Module activation style 2, native hold-and-slide
+ selection. Scoped display-rate request.
+ Per-presentation cleanup and original-parent geometry.
+ Native status-bar layout without extra secondary-SIM translation.
+ Preserves jailbreak crash handlers. No added diagnostic UI or recording.
+ CCBorder is not required.
+ .
+ Layout mod (roothide): Control Center modules shifted down 22pt, header unchanged.
+ .
+Name: ControlCenter18
+Author: evgeniy558
+Icon: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
+SileoDepiction: file:///Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
+
+Package: com.evgeniy558.controlcenter18
+Architecture: iphoneos-arm64
+Version: 3.0-beta+ccborderpower.14+shift22
+Section: Tweaks
+Maintainer: evgeniy558
+Installed-Size: 17265
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0), preferenceloader, uikittools, launchctl
+Filename: debs/ControlCenter18-3.0_dafeiyu_-rootless.deb
+Size: 8152074
+MD5sum: 61023c902bde37313d375f7f0dff9ff5
+SHA1: 87cf84529cf1d99c66834b13b257281e5dbb1ee1
+SHA256: 20a62a4d220a19f52a9c438391fa3ac211141e6f7e624ce1c2a1f342d4dcd546
+SHA512: 1143f385dfe391bf9b49fce10d935d465ea606b24870c4f3b3fa5bcc10bba01c3b538087a4f1ebf08e2307802c0f7dc4a3f1245635a4f21d9b7524d3a351454b
+Description: The full iOS 18 Control Center for iOS 16 and 17 (iPhone only).
+ ControlCenter18 brings the full iOS 18 Control Center to iOS 16 and 17. It's not a theme or a reskin: modules, pages and gestures work the same way they do on iOS 18.
+ .
+ iPhone only. iPad is not supported.
+ .
+ Pages and Customizable Modules
+ Control Center is no longer limited to a single page. Add as many pages as you like and move between them with a swipe or with the indicator on the side. Every module is customizable: change the size of any module to 1×1, 1×2 or 2×2. Some modules, such as the player, can be resized even more flexibly.
+ .
+ Editing Right in Control Center
+ Tap "+" in the top-left corner of the screen or press and hold an empty spot to enter edit mode. Move modules or remove the ones you don't need right in Control Center, with no need to open Settings.
+ .
+ Connectivity Module
+ Wi-Fi, Bluetooth, AirDrop, Cellular Data, Personal Hotspot, VPN and Airplane Mode are all together in the new Connectivity module. Open the module to see all of its buttons as a list.
+ .
+ Player
+ The player module now shows the album artwork, with a soft glow around it that matches the colors of the song that's playing, just like on iOS 18.
+ .
+ Everything Else
+ Focus, Flashlight, Timer, Calculator, Camera, Code Scanner, Silent Mode, Hearing and other system modules are redrawn in the iOS 18 style. Shortcut and Open App controls are included too, and Settings › Control Center looks like it does on iOS 18, including "Reset Control Center".
+ .
+ Settings
+ You'll find the tweak in Settings › ControlCenter18. It's turned off after installation, so turn it on and respring. There you can also save your layout as a preset to import later, and if SpringBoard ever crashes, send us the crash log in one tap (logs are kept for 3 days).
+ .
+ Before You Start
+ Turn off other tweaks that change Control Center: themes, module styles and custom layouts. ControlCenter18 draws the whole Control Center itself, so they will conflict.
+ .
+ This is a beta. If something doesn't work, send us the crash log from the settings and we'll fix it.
+ .
+ ControlCenter18 переносит полноценный пункт управления из iOS 18 на iOS 16 и 17. Это не тема и не перерисовка: модули, страницы и жесты работают так же, как на iOS 18.
+ .
+ Только iPhone. iPad не поддерживается.
+ .
+ Страницы и настраиваемые модули
+ Пункт управления больше не ограничен одной страницей. Добавляйте сколько угодно страниц и удобно переключайтесь между ними свайпами или с помощью индикатора сбоку. Каждый модуль настраивается: у любого модуля можно изменить размер на 1×1, 1×2 или 2×2. А у некоторых модулей, например у плеера, размер настраивается ещё гибче.
+ .
+ Редактирование прямо в шторке
+ Нажмите «+» в левом верхнем углу экрана или зажмите свободное место, чтобы войти в режим редактирования. Перемещайте модули и убирайте ненужные прямо в пункте управления — заходить для этого в настройки не нужно.
+ .
+ Модуль связи
+ Wi-Fi, Bluetooth, AirDrop, сотовые данные, режим модема, VPN и авиарежим собраны в новом модуле связи. Откройте модуль, чтобы увидеть все его кнопки в виде списка.
+ .
+ Плеер
+ Модуль плеера теперь показывает обложку, а вокруг неё — лёгкое свечение в цвет проигрываемой песни, точно так же, как на iOS 18.
+ .
+ Всё остальное
+ Фокусирование, фонарик, таймер, калькулятор, камера, сканер кода, бесшумный режим, слух и другие системные модули перерисованы в стиле iOS 18. Есть и элементы управления «Быстрая команда» и «Открыть приложение», а раздел «Настройки» › «Пункт управления» выглядит так же, как в iOS 18, вместе с кнопкой «Сбросить пункт управления».
+ .
+ Настройки
+ Твик находится в разделе «Настройки» › «ControlCenter18». После установки он выключен — включите его и сделайте респринг. Там же можно сохранить пресет, импортировать, а ещё отправить нам крашлог.
+ .
+ Перед началом
+ Отключите другие твики, которые меняют пункт управления: темы, стили модулей и собственные раскладки. ControlCenter18 сам рисует весь пункт управления, поэтому они будут конфликтовать.
+ .
+ Это бета-версия. Если что-то не работает, отправьте нам крашлог из настроек, и мы всё исправим.
+ .
+ .
+ Repo: https://repo.ya-ebal.mom
+ .
+ Local RootHide modification: hold the power button to open the eight-item
+ CCBorder menu, slide to select, and release to perform the action.
+ Native UIKit menu with 225-point menu and list measurement.
+ Adaptive system ultra-thin material, native labels and animation.
+ Original button press effect with native highlight completion adapter.
+ Module activation style 2, native hold-and-slide
+ selection. Scoped display-rate request.
+ Per-presentation cleanup and original-parent geometry.
+ Native status-bar layout without extra secondary-SIM translation.
+ Preserves jailbreak crash handlers. No added diagnostic UI or recording.
+ CCBorder is not required.
+ .
+ Layout mod (rootless): Control Center modules shifted down 22pt, header unchanged.
+ .
+Name: ControlCenter18
+Author: evgeniy558
+Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
+SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
+
+Package: com.user.freestatusbar
+Architecture: iphoneos-arm64
+Version: 3.2.21
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 264
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Filename: debs/FreeStatusBar_3.2.21_iphoneos-arm64.deb
+Size: 62740
+MD5sum: 22934a64aaf82d8ba3627b0c77c7c8a5
+SHA1: dc076c1f03b930c81518e0220bd5291e5073d314
+SHA256: 98a0a7d1ec0d75d0ae85db6316ddb49f2fab90170d41d5f934eaa751f807e584
+SHA512: 13a12a4851d64a5026ed47c6ec8dab1c9fbe12067d32431a0d93e1fb9358ee800ef17201194e552bd80f9e7623331013709fbf276ef5dfedf8caabe7f5eafdfa
+Description: 状态栏自定义（作者：大飞鱼）
+ 支持自定义时间格式、秒数、24 小时制，农历、星期、公历日期，运营商文字，
+ 系统天气与实时网速，逐项隐藏状态栏图标，以及时间字号与颜色。
+ 设置修改即时生效，适配 rootless 与 RootHide，仅注入 SpringBoard。
+Name: 自由状态栏
+Author: 大飞鱼
+
+Package: com.user.freestatusbar
+Architecture: iphoneos-arm64e
+Version: 3.2.21
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 264
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Filename: debs/FreeStatusBar_3.2.21_iphoneos-arm64e.deb
+Size: 63094
+MD5sum: 05d35a918207c6a75c5f47acfebd6031
+SHA1: 5d54bedbde960eae088d15f66665d69e136fb27b
+SHA256: 029b9f9c9c57bf5668d3220e3c5a0059da2ccedf48a913b2e94de291e906f6a8
+SHA512: 465cbfcbb7c58d61a7b2991ea7ecdcfa7bcce4a2a8f9c56971b494a2a5acfb2b879ea3a856f5949d1bf16e427ff8e31de0e62e9ecbd43f037fca437e3a904c08
+Description: 状态栏自定义（作者：大飞鱼）
+ 支持自定义时间格式、秒数、24 小时制，农历、星期、公历日期，运营商文字，
+ 系统天气与实时网速，逐项隐藏状态栏图标，以及时间字号与颜色。
+ 设置修改即时生效，适配 rootless 与 RootHide，仅注入 SpringBoard。
+Name: 自由状态栏
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64e
+Version: 4.5.2
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1448
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/HomeBacRing-4.5.2-arm64e.deb
+Size: 616866
+MD5sum: 942d954cd794b70eaef19e5b6d0dc705
+SHA1: 5cced4bdd90f4d768eea49280f086310ad676f83
+SHA256: 8a48d65f2bb46584fa098691136768f75a28c70ada77239b11a9609f9ad16d4f
+SHA512: 128300476dad3d49574f2f60a317476f83eaa64159e5c55b768d2b2543da8e492ccfa961974ad69a0f7111721fe2742714b295393868e3c1d9bbfdc31c2f7ecc
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Name: HomeBackRing
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64
+Version: 4.5.2
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1448
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/HomeBackRing-4.5.2-arm64.deb
+Size: 617176
+MD5sum: 4d0b71c411c2fff6252fd944554b8397
+SHA1: 29acd8ec3bc760a2e59d59904e8d4246b221fc50
+SHA256: 7f578e1d773c1c44e4ca1bed3bb705fa89d2fcc0056657584572c5d7b3b52eb6
+SHA512: 844c3ee4e9f01fd4eeaa18e11a37bf8e14febb3014379e4eb27db940d7a9ceee778e382b0c3d3997c858eaa90f9cc250e3b8ef8914d8e382b797023020b1171e
+Description: 碰 Home 键即可返回上一级，按压等系统原生操作保持不变
+ .
+ 固态压感 Home 键（iPhone 7/8/8Plus、SE2/SE3）：碰金属环后松手返回。
+ 机械 Home 键（iPhone 5s/6/6s/SE1、iPad）：短按返回、长按回主页、锁屏短按进主页。
+ 自动识别设备类型，也可在设置里手动切换。iOS 15 及以上。
+ .
+ 设置包含快速设置、应用管理、广告跳过、诊断与日志、高级、使用说明。
+ 支持 rootless 与 roothide，配置修改即时生效。
+Name: HomeBackRing
+Author: 大飞鱼
+
+Package: com.aronsz26.lockscreenrestore
+Architecture: iphoneos-arm64
+Version: 1.9.7+lunar1-1
+Section: Tweaks
+Maintainer: aronsz26
+Installed-Size: 824
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0), firmware (<< 17.0), preferenceloader
+Filename: debs/LockScreenRestore-1.9.7-lunar-cn-dual.deb
+Size: 146330
+MD5sum: 1f8a771a2374bc787a45b3d1bd019fb6
+SHA1: b41e307b1a60f85107ae6f56bce5955f8cd3e55e
+SHA256: 41860d732e9129cd02ff664e941723fb0cd7e20b0006ad8b35c45342a46f7d1c
+SHA512: 14f82fd91f719b7b0906f44dc8382d8a5c05eb3a8dcf3008de51b436441c9d06d2ea8a8a6e54c87526cd5e2cd98c676d4ef22afffbc6ae68d3d3fb33ca11a390
+Description: 基于 LockScreenRestore 1.9.7 的定制版：iOS 16 锁屏恢复 iOS 15 风格，并加入中文农历
+ 本次修改（1.9.7+lunar1）：
+ 1. 时钟下方日期改为「12月10日 星期四」。
+ 2. 日期下方新增农历行「丙午年冬月初二」；字号与间距参照苹果官方锁屏，农历标签并入系统日期视图，随日期的字体、颜色和动画一起变化。
+ 3. 设置页与弹窗全面简体中文，并在设置页顶部写明本次修改。
+ 4. 跨零点或切换时区时自动刷新公历与农历（明天会显示星期五），无需重新锁屏。
+ 5. 保持 arm64 + arm64e 双架构；其余功能与官方 1.9.7 一致。
+Name: LockScreenRestore
+Author: aronsz26
+SileoDepiction: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/sileo.json
+Icon: https://aronsz26.github.io/depictions/lockscreenrestore/depiction/icon.png
+
+Package: com.dafeiyu.tapbackm
+Architecture: iphoneos-arm64
+Version: 1.1.3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1732
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/Tapbackm_1.1.3_iphoneos-arm64.deb
+Size: 720304
+MD5sum: eab4c7ff24e33cae9a9896318bc9a9a5
+SHA1: f3fd849256baf859a49cb4f61af8fa64fede1fc0
+SHA256: 4ad7853db5e17d521700d7dbe476f8798f0c3a64e6d7f30a18de4960c35a3849
+SHA512: 8d48035ce9f092201f15f12fc025d5f6945aa83b1daaa47c4d1fc301bc8ab6ba85f13fa02474d0a8632e061155166c94230644bf3c4d7304cdd2bbf6c1474763
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 轻触/按压、固态 Home 碰环轻触、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Name: Tapback-M
+Author: 大飞鱼
+
+Package: com.dafeiyu.tapbackm
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 1732
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/Tapbackm_1.1.3_iphoneos-arm64e.deb
+Size: 719938
+MD5sum: d67f249f752b90e62158a7ae3a5df309
+SHA1: 53fdc4ec07c4a3d2fa088f91bce0b8cd771d49cf
+SHA256: 8082cc7de3e61738f0cf8d3039a10965d66dce8f6cfa881bd33aaef6226c789f
+SHA512: 8ae17e7e29c28d42ed43622c05722b4cc6e84d2e1e4d02710a0eee9cf4850c7211cb8b144cd3a53c2d930fc8847f3dd6c54db680b4701b83b55d7abd030b4856
+Description: 轻点 Home / 小白条即可返回上一级
+ .
+ 机械 Home 轻触/按压、固态 Home 碰环轻触、全面屏小白条轻点统一发出 backreq，
+ 由 App 侧决策中心按固定顺序执行返回：收键盘 → dismiss → pop → App 专属适配 →
+ 视图树兜底 → 顶层回桌面（可选）→ 不操作。
+ .
+ 支持 rootless / roothide，arm64 + arm64e。iOS 15.0 及以上。
+Name: Tapback-M
+Author: 大飞鱼
+
+Package: com.dafeiyu.ccscale
+Architecture: iphoneos-arm64
+Version: 1.9-3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
+Filename: debs/com.dafeiyu.ccscale_1.9-3_iphoneos-arm64.deb
+Size: 4460
+MD5sum: e74d7b4cfa6f1617ca1ae1f188157f3e
+SHA1: d9be27f35e5aedae1ab61039947c442a222210fd
+SHA256: a13c0b8252f01cad70eebbd34a401c110a8c7b2b0181ffe5eebbba433b6672e7
+SHA512: 5e2d9ef764091d952398f7a00b85ec2f8d184eb80e41601d27a163e2f7232a0ec361694faee26caa8e6e0109655f2808430c7f8116be51f499a61e33e9c66bd6
+Description: 独立插件：控制中心整体放大 1.02 倍（参数已写死）
+ 独立插件，把控制中心（含 ControlCenter18）整体放大到 1.02 倍，无需任何配置。
+ .
+ 原理：hook SpringBoard 的 CCUIModularControlCenterOverlayViewController，
+ 布局完成后先修正 bounds 再套用整体缩放，不改动 ControlCenter18 本体。
+ .
+ 参数已写死（安装即生效）：
+ - Scale = 1.02（原生为 1.00）
+ - OffsetX = 0，OffsetY = 0
+ .
+ 不读取任何配置文件，因此重装/升级后效果恒定，不受历史 plist 影响。
+ 如需其他数值，需修改源码中的 kCCScale / kCCOffsetX / kCCOffsetY 后重新编译。
+ .
+ 适用：iPhone SE 3 / iOS 16.1；支持 rootless 与 roothide 环境。
+ 卸载即恢复原状，无安装脚本、无残留。
+Name: CCScale
+Author: 大飞鱼
+
+Package: com.dafeiyu.ccscale
+Architecture: iphoneos-arm64e
+Version: 1.9-3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
+Filename: debs/com.dafeiyu.ccscale_1.9-3_iphoneos-arm64e（roothide.deb
+Size: 4388
+MD5sum: 97a84f310234c73135ae3cbc89594970
+SHA1: 916667df506be3a21f6bdf220c8e8b69deb2fecf
+SHA256: 796ecad0134ee0262f6b7045ff3b1975c8cd785632a86f89b28c1019512bcd0f
+SHA512: 1d78f27870a284d8ff434341d6e6a9da61b6577c439a8595bb2a97afbfd081b6e564134ed93d028172a469ad1158cd94d245dcefb605cb6072b068aae4dbbea2
+Description: 独立插件：控制中心整体放大 1.02 倍（参数已写死）
+ 独立插件，把控制中心（含 ControlCenter18）整体放大到 1.02 倍，无需任何配置。
+ .
+ 原理：hook SpringBoard 的 CCUIModularControlCenterOverlayViewController，
+ 布局完成后先修正 bounds 再套用整体缩放，不改动 ControlCenter18 本体。
+ .
+ 参数已写死（安装即生效）：
+ - Scale = 1.02（原生为 1.00）
+ - OffsetX = 0，OffsetY = 0
+ .
+ 不读取任何配置文件，因此重装/升级后效果恒定，不受历史 plist 影响。
+ 如需其他数值，需修改源码中的 kCCScale / kCCOffsetX / kCCOffsetY 后重新编译。
+ .
+ 适用：iPhone SE 3 / iOS 16.1；支持 rootless 与 roothide 环境。
+ 卸载即恢复原状，无安装脚本、无残留。
+Name: CCScale
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64
+Version: 3.19
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 408
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.dafeiyu.homebackring_3.19_iphoneos-arm64.deb
+Size: 40986
+MD5sum: f2c005b359f8705ed79220539f3d65e5
+SHA1: 45c568c93ea91d4a7bd4e70a3f1f549241d2cc79
+SHA256: cdf7903e82d8bf08461625cc963d0e2b4bc8f0e129e39c96386161b78ab84748
+SHA512: 38c9f7b9feb04659e793707e5472ee3b9dbaee6cdc18b45cbb3a4831b5a5365131eab11baf2850b3b26f16293287666a1e7e1afaf188fbeb91d4f3d341456574
+Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
+ .
+ 适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
+ 不适用：机械式 Home 键设备（iPad 全系、iPhone 6s 及更早）没有电容覆盖检测，
+ 碰环手势物理上无法识别，装上也不会有反应；其它全面屏机型无 Home 键同样不适用。
+ .
+ 支持系统：iOS 15.0 及以上（开发与实测环境为 iPhone SE3 / iOS 16.1；iOS 15 为理论支持，未实机验证）
+ 行为：碰环松手→返回上一级（键盘弹出时先收键盘）；按压回主页、双击多任务、长按等保持系统原生。
+ 架构：dylib 双架构 arm64 + arm64e。
+ 日志：/var/mobile/Library/Preferences/com.dafeiyu.homebackring.log（可随时删除）
+Name: HomeBackRing
+Author: 大飞鱼
+
+Package: com.dafeiyu.homebackring
+Architecture: iphoneos-arm64e
+Version: 3.19
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 408
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/com.dafeiyu.homebackring_3.19_iphoneos-arm64e.deb
+Size: 40816
+MD5sum: a9c916a8f16d69de441b857398e3e7c7
+SHA1: d06d1b176dbf4681dfd796a3db888c59b59d1496
+SHA256: 2a383886ef63d67fcf530c3418055595de354ccaab5f857ba06789a0d086f083
+SHA512: 7d63d9640b50e4f1bd5ad9e79c987003320c9c45a949e1411a83798812d60fce3bb2a8d7bc1d87e9ea6ed16f438de2739e8fff8a6f5905f2b488af05476bff88
+Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
+ .
+ 适用设备：仅限「固态/压感」Home 键机型 —— iPhone 7 / 8 / 8 Plus、iPhone SE 2 / SE 3
+ 不适用：机械式 Home 键设备（iPad 全系、iPhone 6s 及更早）没有电容覆盖检测，
+ 碰环手势物理上无法识别，装上也不会有反应；其它全面屏机型无 Home 键同样不适用。
+ .
+ 支持系统：iOS 15.0 及以上（开发与实测环境为 iPhone SE3 / iOS 16.1；iOS 15 为理论支持，未实机验证）
+ 行为：碰环松手→返回上一级（键盘弹出时先收键盘）；按压回主页、双击多任务、长按等保持系统原生。
+ 架构：dylib 双架构 arm64 + arm64e。
+ 日志：/var/mobile/Library/Preferences/com.dafeiyu.homebackring.log（可随时删除）
+Name: HomeBackRing
+Author: 大飞鱼
+
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64
+Version: 2.1.5
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 864
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_2.1.5_iphoneos-arm64.deb
+Size: 246632
+MD5sum: 1f02dad0dc47e81e3ec7aa30ba3db2f2
+SHA1: 33e07d286515889784db4a5690145447a8122337
+SHA256: 64ec713b35b0241635285af6946f0e3ca4af89a8ddecf02a4f7b695246aa06bf
+SHA512: 664281a7d945e6ccf55076bb09d4880bca817c6e791ffcfa8f3c2dc4262103dcf66e9a39bca38b6d87fc065d4abf1bcdcd375580cd3a245e428408ac69d58871
+Description: 五个图标按钮作为键盘上方的独立工具栏：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 九键、26 键中文、26 键英文统一布局；键盘预留高度，不遮挡候选词和输入框。
+ 按钮、顺序、外观都可自定义。
+ 设置 → KeyRail，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Name: KeyRail 键盘栏
+Author: 大飞鱼
+
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64e
+Version: 2.1.5
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 864
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_2.1.5_iphoneos-arm64e.deb
+Size: 246406
+MD5sum: a7458939d4f690a250e15173013db196
+SHA1: ffdededda3146570a4632d003ffe1c442102b2b9
+SHA256: dcd72b09e2882670959fe489ac5fabeb8628ad412ac4474f0638fbbd071b3294
+SHA512: bf1b46570f093238b8106ca29d580dbc5d36ba18658cb0a47b9b7e1619e1cf9e61840f5d78b69f82f5977d1495e49eae2180117accf2f537235a8143b60cd8c6
+Description: 五个图标按钮作为键盘上方的独立工具栏：设置 / 复制 / 粘贴 / 全选 / 更多。
+ 九键、26 键中文、26 键英文统一布局；键盘预留高度，不遮挡候选词和输入框。
+ 按钮、顺序、外观都可自定义。
+ 设置 → KeyRail，或点工具条上的齿轮打开内置面板。
+ 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
+ 仅供本人自己使用。如安装出现问题请卸载。
+Name: KeyRail 键盘栏
+Author: 大飞鱼
+
+Package: com.dafeiyu.nochevron
+Architecture: iphoneos-arm64
+Version: 1.0-3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
+Filename: debs/com.dafeiyu.nochevron_1.0-3_iphoneos-arm64.deb
+Size: 4302
+MD5sum: ddb2b9a2f2959bf2e761d8b4c86fd916
+SHA1: ea83aef8278a7c1e3b954eb552f753db15d3bdce
+SHA256: 9e9b589c3bb293d694ad8a9fe8f4c8a440b9ab59e505aa986e1f3a0e6d5234bc
+SHA512: 4c4f77cea1170bfc6f334221593e021a19e3ec23940b00e624bcb281e93730b73960e352edf7a7a225280d4dcf2011c9c316d166773c1baf5c48f6da355327e6
+Description: 独立插件，隐藏控制中心顶部的「拉手」(chevron)
+Tag: compatible_min::ios16.0
+Name: NoChevron
+Author: 大飞鱼
+
+Package: com.dafeiyu.nochevron
+Architecture: iphoneos-arm64e
+Version: 1.0-3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 168
+Depends: mobilesubstrate, firmware (>= 16.0), firmware (<< 18.0)
+Filename: debs/com.dafeiyu.nochevron_1.0-3_iphoneos-arm64e_roothide.deb
+Size: 4234
+MD5sum: 05b9cb26d915d734f6b099389e43daef
+SHA1: 697d9b52223394bac893bf4dc14a5d4b0afd2041
+SHA256: b599ab30e1ea63826571c2cba20e3ba0a3f220c250918f3fe2efe51a7e044fff
+SHA512: cbd4c2798e2fffc7fad6da03f72f763ad5575418bc1da17c3a4ec7652a594d92f022673054794643ae03134769b73a16b7e77885b68e89a98de9d294229591e6
+Description: 独立插件，隐藏控制中心顶部的「拉手」(chevron)
+Tag: compatible_min::ios16.0
+Name: NoChevron
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64
+Version: 4.14.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_4.14.0_iphoneos-arm64.deb
+Size: 31906
+MD5sum: cc4d2210fe0b324928d5bd2b5a5999ab
+SHA1: 4001cc43c960f5a343783f74eb7c80081abb759e
+SHA256: d12008d9eb171aa333a48840d71daf461aee6bb81020a888cd5e213627f63b32
+SHA512: 726507e24c839ba3c42dd466bc021f04daa861918e5463e847d9912ff3445d4add25b21bc45734bc40602ba7ed5e1b92001bde4f660e445b0b028e80bce06b80
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白、Home 键或清后台时整个后台页面瞬间消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64e
+Version: 4.14.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_4.14.0_iphoneos-arm64e.deb
+Size: 32228
+MD5sum: bfaadb9b872c8191526368e7371f0471
+SHA1: dd32adab615ef1ca9092240b7fa366a33ad8458e
+SHA256: 8700dbc1fe573b37be0cb23235c2f872efb411aa94d59b2bae7a83a64f8b0a4f
+SHA512: 3d343358f576c0f35f0aa2afa94467e2676801d66f8c05eebb0f3458be7115f1e68b18f2b5c63d50498fbcb59bec1f6fe652254698bcb5fa6a7f8ed7f7a7ef32
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白、Home 键或清后台时整个后台页面瞬间消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64
+Version: 4.15.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 176
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_4.15.0_iphoneos-arm64.deb
+Size: 41668
+MD5sum: 7c892210993843c3141ec55f3a9eb6dd
+SHA1: 6dd129bacc79f614f24aee2962283075ebd17c14
+SHA256: b9b90a49a576a18271e1a629154adf6b9aaef25a54a7a28d10c49227e5810cc9
+SHA512: 7a6cb9c85f3812c5cdafcfd26e78be25579af31ba0946e29bd9bf6154a563d45c7c608588ebe2c379baecfc43540104d96d28fb04bab630628328e251917cb90
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64e
+Version: 4.15.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 176
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_4.15.0_iphoneos-arm64e.deb
+Size: 41424
+MD5sum: c88546b7d1f198bf48f55da05d9c936f
+SHA1: 5da1d629ccd4b822d6420352526c3c7c2e9f48e9
+SHA256: e31b3c2761ef9e239ef02e84c7451ea60d07de1a4104bb7af95a488f8a88d1a8
+SHA512: 80ee3944c3755dc8dc3e3054a2214e052545aa193d537111387035be2b3f535989288e0c23267709c44235f9978f1d9e3247b2d880701b4ada0ddad7dd998dc3
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64
+Version: 4.16.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 176
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_4.16.0_iphoneos-arm64.deb
+Size: 41664
+MD5sum: 5e91708ee1e5ce8c2453a9df50ee4a90
+SHA1: 44b2e4e9062027a3088a7966a0da046a4aa707b8
+SHA256: 8be3c42a734455d0d80cf48209106d6ff0de423c6d92c10f8a92254cd7f2ddf4
+SHA512: 94913ca4302d91af0fd5b6eaae2673b9cfd2392dc1de927904969156a4559eb13e5553f8cb20d48bfe7ca74518fd949b4948a60ff2c2663ae2aee84cb2f78d4d
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64e
+Version: 4.16.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 176
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_4.16.0_iphoneos-arm64e.deb
+Size: 41422
+MD5sum: b8f6a5871390b259f2c5ab8d95c6ae59
+SHA1: f4aeaf1019b750aa6578dd5fa26507cd0ecf2bd9
+SHA256: 44be1658178696799c26dbc8de8effa5e4326c8db3a796f2ae407f8a06091185
+SHA512: c9ad495b4b790659ed45e65ca9354b445351178c48450c72a056719037821bf4d7745001c03dfe92cee7c7527fdde43b10b34e13638a6d910d5d932f866422b7
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64
+Version: 4.50.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 136
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_4.50.0_iphoneos-arm64.deb
+Size: 36938
+MD5sum: 794699b5a6579ca5e56dee27c1c6a566
+SHA1: 52081afaaa75b2318582785e7aac739424b2bf6d
+SHA256: f4c3e823d67b885744dd2566fde76d64fb745c5355d787751e4c726d4a587ba2
+SHA512: b64676ce830c952d7c8f07db191bf8a83b83abafcbf8ab0774010b7c4cde3c36ec11437bdaa2ad89a92c1f9f8a8a0d51857f3612fca43b19311552e7488d87af
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64e
+Version: 4.50.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 152
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_4.50.0_iphoneos-arm64e.deb
+Size: 37424
+MD5sum: ef5d380bf7130e11ae49e04669980fd7
+SHA1: c8861f2a176f33dc79d2756d93f22a7131606d9f
+SHA256: 17604b50ebd25799f6dcaad2695274b06ce5ec3f7e37dbc1b8ab769e643ae3b2
+SHA512: 7932f4ee779109249d1b0cc010dcf3dfa907e0c0b0b74624faae70bd708293ead98e841cf71dac6ade91f2328b27df25d79faeb02b2b625c68a4a316df99cfe0
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.llld.fugap
+Architecture: iphoneos-arm64
+Version: 2.2.4-1
+Priority: optional
+Section: Tweaks
+Maintainer: 来了老弟 (repack fix)
+Installed-Size: 584
+Depends: mobilesubstrate | ellekit
+Filename: debs/控制中心间距调整.deb
+Size: 143564
+MD5sum: b17bf7ddbc6e7e0082e3b56de4b0f3d4
+SHA1: 685c1db62bb3a340ca156f4c01559401998f3787
+SHA256: b97ebc0483989790a24b21e7441f4c6754dc7593b9d5ba6e651ded47271099eb
+SHA512: 83a278e9a285fd814919f5c7a7f62221bd41dd64e16650d3f345be39df2e4038c75e58125689a37aa32d213f680b64fd3b9eb7178b98193f52574628e042e40a
+Description: 调节控制中心空白部分以及隐藏状态栏（rootless / Dopamine / iOS16 修复版）
+ 修正：去掉对 libcolorpicker 的硬依赖，避免 dylib 加载失败导致插件完全无效果。
+Author: smokin1337
+Name: FUGap控制中心间距-rootless
+

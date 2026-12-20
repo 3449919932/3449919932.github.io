@@ -1,15 +1,16 @@
-Origin: AirBridge
-Label: AirBridge
+Origin: Krabs Repo
+Label: Krabs Repo
 Suite: stable
-Version: 2.0.10
+Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: AirBridge 越狱插件源（含 App 全家桶 / 仅助手插件）
-Date: Sun, 20 Dec 2026 20:03:35 +0800
+Description: Krabs Repo
+Support: https://3449919932.github.io/
+Icon: https://3449919932.github.io/CydiaIcon.png
 MD5Sum:
- 51ed1f4927ed1fdfea52bae45971339a 4579 Packages
- 07decbeaf1fc46b7434231d2741e6a3d 1362 Packages.gz
+ 69b0b5757d78003e8e38b257a803a669  50593 Packages
+ e35be6b76a73df3145cc7511f8e7238b  14487 Packages.gz
 SHA256:
- a3c0831f054bfc4202ed0bc9d11b706de2469eb79ea0b12a0b4c343a89f8e8b2 4579 Packages
- 93ad7c00f0e617dcc4aa0789cff4c0d4f96094e3e55b4fa0617c022d72edade2 1362 Packages.gz
+ ccd0276448efd3dd6ae8088d6236fbed560206c7a15e3aa75040f7a54315357d  50593 Packages
+ 45bf3aa0d804b355731a6413e6c60554be9c3f776d701d5a0eec6c0f554fb229  14487 Packages.gz
