@@ -1,20 +1,3 @@
-Package: com.airbridge.paste.roothide
-Architecture: iphoneos-arm64e
-Version: 2.0.10-1
-Section: Tweaks
-Maintainer: AirBridge
-Installed-Size: 172
-Depends: firmware (>= 15.0), ellekit | mobilesubstrate
-Filename: debs/AirBridge-allinone-roothide_2.0.10_iphoneos-arm64e.deb
-Size: 179256
-MD5sum: 2a44e3015a0cb4f46b9929804bea58ae
-SHA1: e70753f92832265e71264dd49112533429c0906a
-SHA256: e93abd652e1ae5cf97c7e29ecbbf7fe93ce034edd4d394184ab6f53be4c862cb
-SHA512: a3e8ecdb62afc670212cf4eb0489881b269663952e0671f656bed007152b3db1b29b1a7658953988c1a91814823e466643354ac2f1bdafc54d6a071334b763b9
-Description: AirBridge 全家桶（roothide）：桌面 App（含「已收到」二级页、一键清除/多选删除）+ SpringBoard 剪贴板助手（后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对信息、文件通知）。
-Name: AirBridge 隔空快传（含 App·roothide）
-Author: AirBridge
-
 Package: com.airbridge.paste
 Architecture: iphoneos-arm64e
 Version: 2.0.11-1
@@ -36,23 +19,6 @@ Author: AirBridge
 
 Package: com.airbridge.paste
 Architecture: iphoneos-arm64
-Version: 2.0.10-1
-Section: Tweaks
-Maintainer: AirBridge
-Installed-Size: 172
-Depends: firmware (>= 15.0), ellekit | mobilesubstrate
-Filename: debs/AirBridge-allinone-rootless_2.0.10_iphoneos-arm64.deb
-Size: 179332
-MD5sum: d43cdcda909c8f8f500396fc0f1c8e8b
-SHA1: 257a427ffbfdc061c04b40c4a3f80361950a3860
-SHA256: 21f6e39cb57f6b521196ad1c68f8ef392d7ae4a5fa81f5dfbb445e51dcaefe04
-SHA512: a8741c9dc8ce42d0d09e91a90ba7982405b780b7407f63b517337c3801169d9833345437fdbb34b0679760270f9bd81ea7af51ab5c6797746b9c5fbdf2372287
-Description: AirBridge 全家桶（rootless）：桌面 App（含「已收到」二级页、一键清除/多选删除）+ SpringBoard 剪贴板助手（后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对信息、文件通知）。
-Name: AirBridge 隔空快传（含 App·rootless）
-Author: AirBridge
-
-Package: com.airbridge.paste
-Architecture: iphoneos-arm64
 Version: 2.0.11-1
 Section: Tweaks
 Maintainer: AirBridge
@@ -68,25 +34,6 @@ SHA256: ce7b9afce68bf7cd70f307c7736f6a822d606442a2609380b39362c93682be4a
 SHA512: 6e3408fabec72d9771e7c334412f234adcfd9677ef39ba7ecac35cc47f61a42837a6e86a1e789f04b05e9f93925e8abb057faeb496ba0879d8821385adb813f7
 Description: AirBridge 全家桶（无根 rootless，适用于 Dopamine rootless / Serotonin）：桌面 App（含「已收到」二级页、一键清除/多选删除）+ SpringBoard 剪贴板助手（后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对信息、文件通知）。同包名另有影根 roothide（iphoneos-arm64e）版本，Sileo 会按设备架构自动只显示对应版本。
 Name: AirBridge 隔空快传（无根 rootless）
-Author: AirBridge
-
-Package: com.airbridge.paste.helper.roothide
-Architecture: iphoneos-arm64e
-Version: 2.0.10-1
-Section: Tweaks
-Maintainer: AirBridge
-Installed-Size: 172
-Depends: firmware (>= 15.0), ellekit | mobilesubstrate
-Conflicts: com.airbridge.paste.roothide
-Replaces: com.airbridge.paste.roothide
-Filename: debs/AirBridge-helper-roothide_2.0.10_iphoneos-arm64e.deb
-Size: 19810
-MD5sum: a883da504f4f08ebc756f4a27e5629df
-SHA1: 85029443bf33a150c3cc3c7f64c77227f741414e
-SHA256: 9b91002161c9673c8b21ca753bc5a96ebb11f37ec7fcc74fe2b74f78fef79056
-SHA512: 8b76a149452cace00550dce8c0939890fadb6db7ce05c24d294a4655e8442a3e50565f331ebbd4b6f126fc5eb2937f79d0a6bd8329cc29f6fe0a74bb85ab1bf7
-Description: AirBridge 越狱助手（roothide，仅 SpringBoard 插件，不含桌面 App）：后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对、接收文件写入 文件 App 的 iCloud Drive/下载。桌面 App 请用 TrollStore 安装 AirBridge-iOS.ipa（装好后 文件 App → 我的 iPhone → AirBridge → Downloads 原生可见）。
-Name: AirBridge 剪贴板助手（仅助手·不含 App·roothide）
 Author: AirBridge
 
 Package: com.airbridge.paste.helper
@@ -106,25 +53,6 @@ SHA256: e714a5c4f386ebcf1ab94873910bac26893ac2b4291bce46649532cf847ac010
 SHA512: 0039851d3166f9b15ccb9d2f42d715d10eeea7c3a7711b11ef429434b49b5d3540e147afae5cbedf00d8fdae0a19ded9e35bdd8aab8eb446eed5adc4cdaf5d12
 Description: AirBridge 越狱助手（影根 roothide，仅 SpringBoard 插件，不含桌面 App）：后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对、接收文件写入 文件 App 的 iCloud Drive/下载。桌面 App 请用 TrollStore 安装 AirBridge-iOS.ipa（装好后 文件 App → 我的 iPhone → AirBridge → Downloads 原生可见）。同包名另有无根 rootless（iphoneos-arm64）版本，Sileo 按设备架构只显示对应版本。
 Name: AirBridge 助手（仅助手·影根 roothide）
-Author: AirBridge
-
-Package: com.airbridge.paste.helper
-Architecture: iphoneos-arm64
-Version: 2.0.10-1
-Section: Tweaks
-Maintainer: AirBridge
-Installed-Size: 172
-Depends: firmware (>= 15.0), ellekit | mobilesubstrate
-Conflicts: com.airbridge.paste
-Replaces: com.airbridge.paste
-Filename: debs/AirBridge-helper-rootless_2.0.10_iphoneos-arm64.deb
-Size: 19918
-MD5sum: 277ec348f5f2dd7c56b726a17abbfafa
-SHA1: 05e91642216a7f9393ba6a53af428635aad88e2f
-SHA256: 71fc36e698e14fa4b34cfa55e7989e466a78247de048d45f0bc4a91eefcf97a1
-SHA512: c50da363801f8f269cfc4c13178706958be4b27b0fabe7e778dcdfd170600f1264e7829c04913341593c65cacf7456d83eded3f0c75354165e9b75d099c84d78
-Description: AirBridge 越狱助手（rootless，仅 SpringBoard 插件，不含桌面 App）：后台免授权读写剪贴板、自动允许粘贴弹窗、共享配对、接收文件写入 文件 App 的 iCloud Drive/下载。桌面 App 请用 TrollStore 安装 AirBridge-iOS.ipa（装好后 文件 App → 我的 iPhone → AirBridge → Downloads 原生可见）。
-Name: AirBridge 剪贴板助手（仅助手·不含 App·rootless）
 Author: AirBridge
 
 Package: com.airbridge.paste.helper
