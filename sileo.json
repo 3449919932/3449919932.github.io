@@ -1,0 +1,14 @@
+{
+  "name": "AirBridge 源",
+  "subtitle": "局域网隔空快传 · 越狱剪贴板助手",
+  "description": "AirBridge：macOS 端 + iOS 越狱插件/App，局域网双向传文件 + 剪贴板自动同步。\n含：\n· com.airbridge.paste / com.airbridge.paste.roothide —— 全家桶（桌面 App + 助手）\n· com.airbridge.paste.helper / com.airbridge.paste.helper.roothide —— 仅助手（配合 TrollStore 安装 IPA 使用，文件显示在 文件 App → 我的 iPhone → AirBridge）\n按越狱类型选 rootless（iphoneos-arm64）或 roothide（iphoneos-arm64e）。",
+  "icon": "https://3449919932.github.io/CydiaIcon.png",
+  "homepage": "https://github.com/3449919932/AirBridge",
+  "tintColor": "#0A84FF",
+  "featuredPackages": [
+    "com.airbridge.paste",
+    "com.airbridge.paste.roothide"
+  ],
+  "packages": [],
+  "screenshots": []
+}
