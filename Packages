@@ -654,11 +654,11 @@ Maintainer: 大飞鱼
 Installed-Size: 128
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
 Filename: debs/com.vflow.tweak_5.0_iphoneos-arm64.deb
-Size: 34242
-MD5sum: 2af25ae9d4df8a14570cbac6aebe00b3
-SHA1: 1fd3330e8eb0296be2510c5ff2fa87223fb6d056
-SHA256: 2065e4e4a3f801da149c74aeeb7c108bca76b2fd2ffe58a9e0d0df4a8c368578
-SHA512: 5402266f34ba674d23d37d6223345e28163364fb1b196c3fb70a1724b91454d4f20fa94b0041fafd85c8bbdd087e930a731c2d4d3ce321cc1b5735b05359d630
+Size: 34246
+MD5sum: 268c5178c1e37e12d46b978cd25d3a21
+SHA1: b49202e826ca561f1bbfb8362cc06b79b77a18a9
+SHA256: 5efb1454941d6ea7cf88fa97a1c50cf1e9baffc2e1f56e33660419b3c94389d5
+SHA512: 927b76d680471607cc4678b3a6e1b9aef35205cd77c3c1c5e28f79d3868f355ca94c2e59da6ea790380db0363ca664671854c2bc666db603676a5cab89476777
 Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角齿轮可设置内存文字与清空按钮开关。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
 Name: 双排后台
 Author: 大飞鱼
@@ -671,11 +671,11 @@ Maintainer: 大飞鱼
 Installed-Size: 128
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
 Filename: debs/com.vflow.tweak_5.0_iphoneos-arm64e.deb
-Size: 34608
-MD5sum: 4f893b1236a49d7d3546578cdd81e192
-SHA1: a3bf120e27c9b1bbbb44a64aa8a4e6c2227363b9
-SHA256: 7f533e43d9ab622dc79f898fab6ee0eed6fa6021af604d0f2b6a0a275c802195
-SHA512: 468f70e0f08cc79acac9d4bce7bcc8ebeef3d597aa292c53d29cec71c007f6d821eb5ff55c338b90a8808c5c56f1c1022e409a5cbb3f3a67d3c10e3a0214276e
+Size: 34612
+MD5sum: ad89fdeb39d969407064cfede78c8894
+SHA1: cc16beea02625ab7bf884f1cf8c83f4a6ea7eef1
+SHA256: bdea3ab86c4d121c4e8f500468c0b3b2fca882003966134a47fc05a1fda37f61
+SHA512: f84b9a5e4ac480b42999f130b7da6ffb1fe71dc945d8fb6c79d4ec33562114a74b2eaecf21f1460526258ce457d6b3a25b1a5d5d4beb9b59c4ecda708a55e1b4
 Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角齿轮可设置内存文字与清空按钮开关。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
 Name: 双排后台
 Author: 大飞鱼
