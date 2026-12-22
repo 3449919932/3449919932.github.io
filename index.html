@@ -1,12 +1,52 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Krabs Repo</title>
-<style>body{font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#0d1117;color:#e6edf3;margin:0;padding:30px 16px;text-align:center}
-h1{font-size:24px}.sub{color:#8b949e;font-size:14px;margin:8px 0 24px}
-.btn{display:inline-block;padding:12px 20px;margin:6px;border-radius:12px;background:#1f6feb;color:#fff;text-decoration:none;font-weight:600}
-.url{color:#58a6ff;font-size:13px;margin-top:24px;word-break:break-all}
-  /* ===== Sileo 精选横幅 ===== */
-</style></head>
-<body><h1>Krabs Repo</h1><div class="sub">rootless / RootHide 双版本 · Sileo / Zebra 通用</div>
-<a class="btn" href="sileo://source/https://3449919932.github.io/">在 Sileo 中打开</a>
-<a class="btn" href="zbra://sources/add/https://3449919932.github.io/">在 Zebra 中打开</a>
-<div class="url">https://3449919932.github.io/</div></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3449919932.github.io</title>
+<style>
+:root{color-scheme:dark;--accent:#34E092}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#040706;color:#f4f8f5;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","PingFang SC",sans-serif}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 18px;position:relative;overflow-x:hidden}
+.bg{position:fixed;inset:0;background:#040706 url("banner.jpg") center/cover no-repeat;opacity:.55}
+.bg:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 12%,color-mix(in srgb,var(--accent) 34%,transparent),transparent 46%),linear-gradient(180deg,rgba(3,6,5,.22),#040706 94%)}
+.card{position:relative;width:min(560px,100%);padding:30px 26px 26px;border-radius:30px;background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.05) 48%,rgba(0,0,0,.25));border:1px solid rgba(255,255,255,.20);box-shadow:0 30px 90px rgba(0,0,0,.60),inset 0 1px 0 rgba(255,255,255,.30);backdrop-filter:blur(26px) saturate(1.25);-webkit-backdrop-filter:blur(26px) saturate(1.25)}
+.head{display:flex;align-items:center;gap:16px}
+.icon{width:84px;height:84px;border-radius:23px;object-fit:cover;border:1px solid rgba(255,255,255,.28);box-shadow:0 14px 32px rgba(0,0,0,.45)}
+h1{margin:0;font-size:27px;letter-spacing:.2px;line-height:1.2}
+.desc{margin:7px 0 0;color:rgba(244,248,245,.72);font-size:14px;line-height:1.55}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.tag{padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);font-size:12px;color:rgba(244,248,245,.86)}
+.btns{display:grid;gap:10px;margin-top:22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:15px 18px;border-radius:16px;text-decoration:none;font-weight:700;font-size:15px;color:#03150d;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 88%,white),var(--accent));border:1px solid rgba(255,255,255,.36);box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+.btn.ghost{color:#f4f8f5;background:rgba(255,255,255,.075);border:1px solid rgba(255,255,255,.16);box-shadow:none}
+.url{margin-top:20px;padding:13px 15px;border-radius:14px;background:rgba(0,0,0,.26);border:1px solid rgba(255,255,255,.09);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:color-mix(in srgb,var(--accent) 70%,white);word-break:break-all;text-align:center}
+.foot{margin-top:16px;text-align:center;font-size:11px;color:rgba(244,248,245,.42)}
+@media(min-width:560px){.btns{grid-template-columns:1fr 1fr}.card{padding:34px 32px 28px}}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<main class="card">
+  <div class="head">
+    <img class="icon" src="CydiaIcon.png" alt="icon">
+    <div>
+      <h1>3449919932.github.io</h1>
+      <p class="desc">精选越狱插件与工具</p>
+    </div>
+  </div>
+  <div class="tags">
+    <span class="tag">Rootless</span>
+    <span class="tag">RootHide</span>
+    <span class="tag">Sileo · Zebra</span>
+  </div>
+  <div class="btns">
+    <a class="btn" href="sileo://source/https://3449919932.github.io/">在 Sileo 中打开</a>
+    <a class="btn ghost" href="zbra://sources/add/https://3449919932.github.io/">在 Zebra 中打开</a>
+  </div>
+  <div class="url">https://3449919932.github.io/</div>
+  <div class="foot">由 PackageHub 一键建源生成</div>
+</main>
+</body>
+</html>
