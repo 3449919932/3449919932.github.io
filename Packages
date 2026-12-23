@@ -732,3 +732,4 @@ Description: 调节控制中心空白部分以及隐藏状态栏（rootless / Do
  修正：去掉对 libcolorpicker 的硬依赖，避免 dylib 加载失败导致插件完全无效果。
 Author: smokin1337
 Name: FUGap控制中心间距-rootless
+
