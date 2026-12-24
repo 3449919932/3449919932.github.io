@@ -528,6 +528,44 @@ Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
 Name: HomeBackRing
 Author: 大飞鱼
 
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64
+Version: 3.2.8
+Section: Tweaks
+Maintainer: dafeiyu
+Installed-Size: 632
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_3.2.8_iphoneos-arm64.deb
+Size: 162336
+MD5sum: 636e174ef4de7264232045a020efd510
+SHA1: 29b560884af6936f68af0351ea4aea191b094c97
+SHA256: cbff459744945ab5f5703278b90f9d91f6b24fdc2844228de980b6cd341848b8
+SHA512: 89c070eae38a458aa3f6cc1e66296fda156a9a00e3127ad6bc2674771512bd604e385f078f74defdfbb4b5943d9d81cd2fe21012b1d620c101bd1e0739e0054b
+Description: Integrated keyboard dock with clean layered architecture.
+Name: KeyRail NG
+Author: dafeiyu
+
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64e
+Version: 3.2.8
+Section: Tweaks
+Maintainer: dafeiyu
+Installed-Size: 632
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_3.2.8_iphoneos-arm64e.deb
+Size: 162130
+MD5sum: 8e1a658872078c56bfa0fd58ca0ec6fd
+SHA1: 28d386c4a8cea78b45bb1282b3fd2d40825254c0
+SHA256: 90bef3d33d4a0f25ff785ba2e440ca987632790c3fffce791657f354d4b92d58
+SHA512: 52feabd7d1104568082f73d8ca7748774a3d615140bd9a4141d7330cec343e1f3faea353fe96cd4a212f267ce43dbdf763004e474c881c7b69ddb5572665acc3
+Description: Integrated keyboard dock with clean layered architecture.
+Name: KeyRail NG
+Author: dafeiyu
+
 Package: com.dafeiyu.nochevron
 Architecture: iphoneos-arm64
 Version: 1.0-3
@@ -685,42 +723,3 @@ Description: 调节控制中心空白部分以及隐藏状态栏（rootless / Do
 Author: smokin1337
 Name: FUGap控制中心间距-rootless
 
-Package: com.dafeiyu.keyrail
-Architecture: iphoneos-arm64
-Version: 3.2.8
-Section: Tweaks
-Maintainer: dafeiyu
-Installed-Size: 632
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.dafeiyu.keybar
-Replaces: com.dafeiyu.keybar
-Filename: debs/com.dafeiyu.keyrail_3.2.8_iphoneos-arm64.deb
-Size: 162336
-MD5sum: 636e174ef4de7264232045a020efd510
-SHA1: 29b560884af6936f68af0351ea4aea191b094c97
-SHA256: cbff459744945ab5f5703278b90f9d91f6b24fdc2844228de980b6cd341848b8
-SHA512: 89c070eae38a458aa3f6cc1e66296fda156a9a00e3127ad6bc2674771512bd604e385f078f74defdfbb4b5943d9d81cd2fe21012b1d620c101bd1e0739e0054b
-Description: KeyRail NG 键盘快捷工具条：一体化 Dock、更多菜单、动作排序删除与跨 App 配置同步。
- 3.2.8 恢复旧版验证过的 Light Impact 轻触震动；提供 rootless 与 roothide 包。
-Name: KeyRail NG
-Author: 大飞鱼
-
-Package: com.dafeiyu.keyrail
-Architecture: iphoneos-arm64e
-Version: 3.2.8
-Section: Tweaks
-Maintainer: dafeiyu
-Installed-Size: 632
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.dafeiyu.keybar
-Replaces: com.dafeiyu.keybar
-Filename: debs/com.dafeiyu.keyrail_3.2.8_iphoneos-arm64e.deb
-Size: 162130
-MD5sum: 8e1a658872078c56bfa0fd58ca0ec6fd
-SHA1: 28d386c4a8cea78b45bb1282b3fd2d40825254c0
-SHA256: 90bef3d33d4a0f25ff785ba2e440ca987632790c3fffce791657f354d4b92d58
-SHA512: 52feabd7d1104568082f73d8ca7748774a3d615140bd9a4141d7330cec343e1f3faea353fe96cd4a212f267ce43dbdf763004e474c881c7b69ddb5572665acc3
-Description: KeyRail NG 键盘快捷工具条：一体化 Dock、更多菜单、动作排序删除与跨 App 配置同步。
- 3.2.8 恢复旧版验证过的 Light Impact 轻触震动；提供 rootless 与 roothide 包。
-Name: KeyRail NG
-Author: 大飞鱼
