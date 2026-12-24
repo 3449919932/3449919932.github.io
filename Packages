@@ -528,54 +528,6 @@ Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
 Name: HomeBackRing
 Author: 大飞鱼
 
-Package: com.dafeiyu.keyrail
-Architecture: iphoneos-arm64
-Version: 2.1.5
-Section: Tweaks
-Maintainer: 大飞鱼
-Installed-Size: 864
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Conflicts: com.dafeiyu.keybar
-Replaces: com.dafeiyu.keybar
-Filename: debs/com.dafeiyu.keyrail_2.1.5_iphoneos-arm64.deb
-Size: 246632
-MD5sum: 1f02dad0dc47e81e3ec7aa30ba3db2f2
-SHA1: 33e07d286515889784db4a5690145447a8122337
-SHA256: 64ec713b35b0241635285af6946f0e3ca4af89a8ddecf02a4f7b695246aa06bf
-SHA512: 664281a7d945e6ccf55076bb09d4880bca817c6e791ffcfa8f3c2dc4262103dcf66e9a39bca38b6d87fc065d4abf1bcdcd375580cd3a245e428408ac69d58871
-Description: 五个图标按钮作为键盘上方的独立工具栏：设置 / 复制 / 粘贴 / 全选 / 更多。
- 九键、26 键中文、26 键英文统一布局；键盘预留高度，不遮挡候选词和输入框。
- 按钮、顺序、外观都可自定义。
- 设置 → KeyRail，或点工具条上的齿轮打开内置面板。
- 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
- 仅供本人自己使用。如安装出现问题请卸载。
-Name: KeyRail 键盘栏
-Author: 大飞鱼
-
-Package: com.dafeiyu.keyrail
-Architecture: iphoneos-arm64e
-Version: 2.1.5
-Section: Tweaks
-Maintainer: 大飞鱼
-Installed-Size: 864
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
-Conflicts: com.dafeiyu.keybar
-Replaces: com.dafeiyu.keybar
-Filename: debs/com.dafeiyu.keyrail_2.1.5_iphoneos-arm64e.deb
-Size: 246406
-MD5sum: a7458939d4f690a250e15173013db196
-SHA1: ffdededda3146570a4632d003ffe1c442102b2b9
-SHA256: dcd72b09e2882670959fe489ac5fabeb8628ad412ac4474f0638fbbd071b3294
-SHA512: bf1b46570f093238b8106ca29d580dbc5d36ba18658cb0a47b9b7e1619e1cf9e61840f5d78b69f82f5977d1495e49eae2180117accf2f537235a8143b60cd8c6
-Description: 五个图标按钮作为键盘上方的独立工具栏：设置 / 复制 / 粘贴 / 全选 / 更多。
- 九键、26 键中文、26 键英文统一布局；键盘预留高度，不遮挡候选词和输入框。
- 按钮、顺序、外观都可自定义。
- 设置 → KeyRail，或点工具条上的齿轮打开内置面板。
- 支持 iOS 15.0 – 17.3.1，rootless 与 roothide。
- 仅供本人自己使用。如安装出现问题请卸载。
-Name: KeyRail 键盘栏
-Author: 大飞鱼
-
 Package: com.dafeiyu.nochevron
 Architecture: iphoneos-arm64
 Version: 1.0-3
@@ -733,3 +685,42 @@ Description: 调节控制中心空白部分以及隐藏状态栏（rootless / Do
 Author: smokin1337
 Name: FUGap控制中心间距-rootless
 
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64
+Version: 3.2.8
+Section: Tweaks
+Maintainer: dafeiyu
+Installed-Size: 632
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_3.2.8_iphoneos-arm64.deb
+Size: 162336
+MD5sum: 636e174ef4de7264232045a020efd510
+SHA1: 29b560884af6936f68af0351ea4aea191b094c97
+SHA256: cbff459744945ab5f5703278b90f9d91f6b24fdc2844228de980b6cd341848b8
+SHA512: 89c070eae38a458aa3f6cc1e66296fda156a9a00e3127ad6bc2674771512bd604e385f078f74defdfbb4b5943d9d81cd2fe21012b1d620c101bd1e0739e0054b
+Description: KeyRail NG 键盘快捷工具条：一体化 Dock、更多菜单、动作排序删除与跨 App 配置同步。
+ 3.2.8 恢复旧版验证过的 Light Impact 轻触震动；提供 rootless 与 roothide 包。
+Name: KeyRail NG
+Author: 大飞鱼
+
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64e
+Version: 3.2.8
+Section: Tweaks
+Maintainer: dafeiyu
+Installed-Size: 632
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_3.2.8_iphoneos-arm64e.deb
+Size: 162130
+MD5sum: 8e1a658872078c56bfa0fd58ca0ec6fd
+SHA1: 28d386c4a8cea78b45bb1282b3fd2d40825254c0
+SHA256: 90bef3d33d4a0f25ff785ba2e440ca987632790c3fffce791657f354d4b92d58
+SHA512: 52feabd7d1104568082f73d8ca7748774a3d615140bd9a4141d7330cec343e1f3faea353fe96cd4a212f267ce43dbdf763004e474c881c7b69ddb5572665acc3
+Description: KeyRail NG 键盘快捷工具条：一体化 Dock、更多菜单、动作排序删除与跨 App 配置同步。
+ 3.2.8 恢复旧版验证过的 Light Impact 轻触震动；提供 rootless 与 roothide 包。
+Name: KeyRail NG
+Author: 大飞鱼
