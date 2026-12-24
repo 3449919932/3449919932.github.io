@@ -672,6 +672,40 @@ Author: 大飞鱼
 
 Package: com.vflow.tweak
 Architecture: iphoneos-arm64
+Version: 6.1.5
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 404
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_6.1.5_iphoneos-arm64.deb
+Size: 73846
+MD5sum: 3df1b1661a5582cc62d4b5df894a0fff
+SHA1: 32d21e086b43a4eae3fcf5df14ff42120d5c3094
+SHA256: 8dde5b61044bdaf7ede2e59aada68953fe70cfef32a5aed85ee613a5b0b8e315
+SHA512: b018adebf1c21e897c254452b7e2f9f93d104524462762dc78effbf4b3df01cbe53a835a31837c1d8ee1cc3d9da315c9d760a6427ee9b4946e2010e878f0befe
+Description: VFlow 三合一多任务后台，设置面板右上角可实时切换三种样式：双排 5.0 网格、时间线交错瀑布流、胶囊双卡预览。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64 + arm64e）两个版本。
+Name: VFlow 三合一后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64e
+Version: 6.1.5
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 196
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_6.1.5_iphoneos-arm64e.deb
+Size: 51774
+MD5sum: 9a5b64b108d83b4411f841e0f380181c
+SHA1: a75ee431f3723f1aa46022a5f45668b8dbb49d7d
+SHA256: 843ce8b60aaafc8b6c79c38932c9e43294b5ac6249abb62aa7bfefa5afd2be32
+SHA512: b48f4520fac795e70ec511b97a4be9b19396b111e62140566a1e23175fff950d43ae42ec8bd4e0fd85729c9d62586ff193c6990f896cca1a9d0c89244338fb82
+Description: VFlow 三合一多任务后台，设置面板右上角可实时切换三种样式：双排 5.0 网格、时间线交错瀑布流、胶囊双卡预览。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64 + arm64e）两个版本。
+Name: VFlow 三合一后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64
 Version: 6.1
 Section: Tweaks
 Maintainer: 大飞鱼
