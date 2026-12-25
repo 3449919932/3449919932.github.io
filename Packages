@@ -255,26 +255,6 @@ Author: evgeniy558
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
 SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
 
-Package: com.user.freestatusbar
-Architecture: iphoneos-arm64e
-Version: 3.2.21
-Section: Tweaks
-Maintainer: 大飞鱼
-Installed-Size: 264
-Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
-Filename: debs/FreeStatusBar_3.2.21_iphoneos-arm64e.deb
-Size: 63094
-MD5sum: 05d35a918207c6a75c5f47acfebd6031
-SHA1: 5d54bedbde960eae088d15f66665d69e136fb27b
-SHA256: 029b9f9c9c57bf5668d3220e3c5a0059da2ccedf48a913b2e94de291e906f6a8
-SHA512: 465cbfcbb7c58d61a7b2991ea7ecdcfa7bcce4a2a8f9c56971b494a2a5acfb2b879ea3a856f5949d1bf16e427ff8e31de0e62e9ecbd43f037fca437e3a904c08
-Description: 状态栏自定义（作者：大飞鱼）
- 支持自定义时间格式、秒数、24 小时制，农历、星期、公历日期，运营商文字，
- 系统天气与实时网速，逐项隐藏状态栏图标，以及时间字号与颜色。
- 设置修改即时生效，适配 rootless 与 RootHide，仅注入 SpringBoard。
-Name: 自由状态栏
-Author: 大飞鱼
-
 Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64e
 Version: 4.5.2
