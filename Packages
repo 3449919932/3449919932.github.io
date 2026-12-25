@@ -631,23 +631,6 @@ Name: VFlow 三合一后台
 Author: 大飞鱼
 
 Package: com.vflow.tweak
-Architecture: iphoneos-arm64e
-Version: 6.1
-Section: Tweaks
-Maintainer: 大飞鱼
-Installed-Size: 196
-Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
-Filename: debs/com.vflow.tweak_6.1_iphoneos-arm64e.deb
-Size: 64418
-MD5sum: 98681146cb4c2238f4376e5cc0f7d729
-SHA1: 9340939e2bb832af02bf6a98a26510956b8da8a5
-SHA256: f244a77cdbe50b6876cad227f7a8c1945f753037380a0498e8cac79c4006685b
-SHA512: 141eaf8875c31f6f68c59f3784bd7c23983e7e3fb668fd7aedc8b195d0fcb294e2e62037e8de19bf191cbc39fb70aef35035d4d00b6f207b505ba8147621bf84
-Description: VFlow 三合一多任务后台，设置面板右上角可实时切换三种样式：双排 5.0 网格、时间线交错瀑布流、胶囊双卡预览。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
-Name: VFlow 三合一后台
-Author: 大飞鱼
-
-Package: com.vflow.tweak
 Architecture: iphoneos-arm64
 Version: 6.3.3
 Section: Tweaks
