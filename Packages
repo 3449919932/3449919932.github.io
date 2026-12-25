@@ -738,6 +738,40 @@ Description: VFlow 三合一多任务后台，设置面板右上角可实时切�
 Name: VFlow 三合一后台
 Author: 大飞鱼
 
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64
+Version: 6.3.3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 228
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_6.3.3_iphoneos-arm64.deb
+Size: 79304
+MD5sum: 42742c8cb181936183ec4be984a4dc92
+SHA1: a89d1325e456c03f4180ee6ae8a88ee077d492a1
+SHA256: 552c4b188d043dc242d8630bc51cd7982911ea5ffdc3b7756a347f72d0d93bef
+SHA512: bcfa182b35044bd94f868e36a051d4971303437ae3495b39be2f12c00b316d1355de775e33fce5e37e6f5726e6b4792f52094028b380532d60eaff6741f2ac87
+Description: VFlow 6.3.3：修复横屏下双排 5.0、时间线、胶囊删除单张卡片时，宿主手势与卡片手势重复收到结束回调导致同排/相邻第二张卡也被删除的问题；仅收紧手势所有权判定，布局和其他逻辑不变。提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: VFlow 三合一后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64e
+Version: 6.3.3
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 228
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_6.3.3_iphoneos-arm64e.deb
+Size: 80102
+MD5sum: 9f423fb19f2e6318f1bc9d64647d9499
+SHA1: 9183afb7af2ca655432dca132b0d949ef0c4d58e
+SHA256: a48d35919b936201884760ca5895956aeaa17a87b3ee4b7f7746260626007181
+SHA512: 03714bee58ae2b4e9226385c63f1ed9dfab9aee3856c9b950707a29af7813ed2b06f7575e0c3f1b8ebe3352f04b5c2f082baf61b5dce28014717e1f8192394a3
+Description: VFlow 6.3.3：修复横屏下双排 5.0、时间线、胶囊删除单张卡片时，宿主手势与卡片手势重复收到结束回调导致同排/相邻第二张卡也被删除的问题；仅收紧手势所有权判定，布局和其他逻辑不变。提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: VFlow 三合一后台
+Author: 大飞鱼
+
 Package: com.llld.fugap
 Architecture: iphoneos-arm64
 Version: 2.2.4-1
