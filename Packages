@@ -255,6 +255,46 @@ Author: evgeniy558
 Icon: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/header-icon@3x.png
 SileoDepiction: file:///var/jb/Library/PreferenceBundles/ControlCenter18Prefs.bundle/Depiction/depiction.json
 
+Package: com.user.freestatusbar
+Architecture: iphoneos-arm64
+Version: 3.2.21
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 264
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Filename: debs/FreeStatusBar_3.2.21_iphoneos-arm64.deb
+Size: 62740
+MD5sum: 22934a64aaf82d8ba3627b0c77c7c8a5
+SHA1: dc076c1f03b930c81518e0220bd5291e5073d314
+SHA256: 98a0a7d1ec0d75d0ae85db6316ddb49f2fab90170d41d5f934eaa751f807e584
+SHA512: 13a12a4851d64a5026ed47c6ec8dab1c9fbe12067d32431a0d93e1fb9358ee800ef17201194e552bd80f9e7623331013709fbf276ef5dfedf8caabe7f5eafdfa
+Description: 状态栏自定义（作者：大飞鱼）
+ 支持自定义时间格式、秒数、24 小时制，农历、星期、公历日期，运营商文字，
+ 系统天气与实时网速，逐项隐藏状态栏图标，以及时间字号与颜色。
+ 设置修改即时生效，适配 rootless 与 RootHide，仅注入 SpringBoard。
+Name: 自由状态栏
+Author: 大飞鱼
+
+Package: com.user.freestatusbar
+Architecture: iphoneos-arm64e
+Version: 3.2.21
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 264
+Depends: mobilesubstrate (>= 0.9.7000) | ellekit, preferenceloader
+Filename: debs/FreeStatusBar_3.2.21_iphoneos-arm64e.deb
+Size: 63094
+MD5sum: 05d35a918207c6a75c5f47acfebd6031
+SHA1: 5d54bedbde960eae088d15f66665d69e136fb27b
+SHA256: 029b9f9c9c57bf5668d3220e3c5a0059da2ccedf48a913b2e94de291e906f6a8
+SHA512: 465cbfcbb7c58d61a7b2991ea7ecdcfa7bcce4a2a8f9c56971b494a2a5acfb2b879ea3a856f5949d1bf16e427ff8e31de0e62e9ecbd43f037fca437e3a904c08
+Description: 状态栏自定义（作者：大飞鱼）
+ 支持自定义时间格式、秒数、24 小时制，农历、星期、公历日期，运营商文字，
+ 系统天气与实时网速，逐项隐藏状态栏图标，以及时间字号与颜色。
+ 设置修改即时生效，适配 rootless 与 RootHide，仅注入 SpringBoard。
+Name: 自由状态栏
+Author: 大飞鱼
+
 Package: com.dafeiyu.homebackring
 Architecture: iphoneos-arm64e
 Version: 4.5.2
@@ -488,6 +528,84 @@ Description: 覆盖 Home 键（金属环+中心）后松手 = 返回上一级
 Name: HomeBackRing
 Author: 大飞鱼
 
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64
+Version: 3.2.22
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 772
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_3.2.22_iphoneos-arm64.deb
+Size: 239708
+MD5sum: 8a99040345f43a28958a12cf1b7d7499
+SHA1: 2cfba6c4812338d7dfabfaf4895e640a47848c32
+SHA256: 588f1cf633422fa820df7273d85e111485a0fb6846dcdff4763efdf559c9fd58
+SHA512: 03f98c328704d3c95829594a306f7a5390a244bc549000165400a402bdd00db4f565b5b2ffcb97d653d1b4930a6f1cbe4e8cbbaf6541720953640c868779fd4d
+Description: Integrated keyboard dock with clean layered architecture.
+Name: KeyRail NG
+Icon: https://3449919932.github.io/icons/KeyRailNG.png
+Author: 大飞鱼
+
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64e
+Version: 3.2.22
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 772
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_3.2.22_iphoneos-arm64e.deb
+Size: 239428
+MD5sum: 53d1c1c9b2ab172559d8a90f68efe9f4
+SHA1: 6e909def9876e7e34b78a7953cacc9bd9f456417
+SHA256: f490e5c6511a3914f623fe10e1969bc800a7911f92049b597dd3391f23ea7db8
+SHA512: fdfd025dddd3865427a9451a2cfb2fe2f34660124b84f9a27e527792cb6b91b993287af1cd3e8f678e7fd61c06126a4368d54013d480fcc2bd8d60cea8efe6dc
+Description: Integrated keyboard dock with clean layered architecture.
+Name: KeyRail NG
+Icon: https://3449919932.github.io/icons/KeyRailNG.png
+Author: 大飞鱼
+
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64
+Version: 3.2.8
+Section: Tweaks
+Maintainer: dafeiyu
+Installed-Size: 632
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_3.2.8_iphoneos-arm64.deb
+Size: 162336
+MD5sum: 636e174ef4de7264232045a020efd510
+SHA1: 29b560884af6936f68af0351ea4aea191b094c97
+SHA256: cbff459744945ab5f5703278b90f9d91f6b24fdc2844228de980b6cd341848b8
+SHA512: 89c070eae38a458aa3f6cc1e66296fda156a9a00e3127ad6bc2674771512bd604e385f078f74defdfbb4b5943d9d81cd2fe21012b1d620c101bd1e0739e0054b
+Description: Integrated keyboard dock with clean layered architecture.
+Name: KeyRail NG
+Author: dafeiyu
+
+Package: com.dafeiyu.keyrail
+Architecture: iphoneos-arm64e
+Version: 3.2.8
+Section: Tweaks
+Maintainer: dafeiyu
+Installed-Size: 632
+Depends: mobilesubstrate, preferenceloader
+Conflicts: com.dafeiyu.keybar
+Replaces: com.dafeiyu.keybar
+Filename: debs/com.dafeiyu.keyrail_3.2.8_iphoneos-arm64e.deb
+Size: 162130
+MD5sum: 8e1a658872078c56bfa0fd58ca0ec6fd
+SHA1: 28d386c4a8cea78b45bb1282b3fd2d40825254c0
+SHA256: 90bef3d33d4a0f25ff785ba2e440ca987632790c3fffce791657f354d4b92d58
+SHA512: 52feabd7d1104568082f73d8ca7748774a3d615140bd9a4141d7330cec343e1f3faea353fe96cd4a212f267ce43dbdf763004e474c881c7b69ddb5572665acc3
+Description: Integrated keyboard dock with clean layered architecture.
+Name: KeyRail NG
+Author: dafeiyu
+
 Package: com.dafeiyu.nochevron
 Architecture: iphoneos-arm64
 Version: 1.0-3
@@ -526,69 +644,103 @@ Author: 大飞鱼
 
 Package: com.vflow.tweak
 Architecture: iphoneos-arm64
-Version: 6.1.5
+Version: 4.50.0
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 404
+Installed-Size: 136
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
-Filename: debs/com.vflow.tweak_6.1.5_iphoneos-arm64.deb
-Size: 73846
-MD5sum: 3df1b1661a5582cc62d4b5df894a0fff
-SHA1: 32d21e086b43a4eae3fcf5df14ff42120d5c3094
-SHA256: 8dde5b61044bdaf7ede2e59aada68953fe70cfef32a5aed85ee613a5b0b8e315
-SHA512: b018adebf1c21e897c254452b7e2f9f93d104524462762dc78effbf4b3df01cbe53a835a31837c1d8ee1cc3d9da315c9d760a6427ee9b4946e2010e878f0befe
-Description: VFlow 三合一多任务后台，设置面板右上角可实时切换三种样式：双排 5.0 网格、时间线交错瀑布流、胶囊双卡预览。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64 + arm64e）两个版本。
-Name: VFlow 三合一后台
+Filename: debs/com.vflow.tweak_4.50.0_iphoneos-arm64.deb
+Size: 36938
+MD5sum: 794699b5a6579ca5e56dee27c1c6a566
+SHA1: 52081afaaa75b2318582785e7aac739424b2bf6d
+SHA256: f4c3e823d67b885744dd2566fde76d64fb745c5355d787751e4c726d4a587ba2
+SHA512: b64676ce830c952d7c8f07db191bf8a83b83abafcbf8ab0774010b7c4cde3c36ec11437bdaa2ad89a92c1f9f8a8a0d51857f3612fca43b19311552e7488d87af
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
 Author: 大飞鱼
 
 Package: com.vflow.tweak
 Architecture: iphoneos-arm64e
-Version: 6.1.5
+Version: 4.50.0
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 196
+Installed-Size: 152
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
-Filename: debs/com.vflow.tweak_6.1.5_iphoneos-arm64e.deb
-Size: 51774
-MD5sum: 9a5b64b108d83b4411f841e0f380181c
-SHA1: a75ee431f3723f1aa46022a5f45668b8dbb49d7d
-SHA256: 843ce8b60aaafc8b6c79c38932c9e43294b5ac6249abb62aa7bfefa5afd2be32
-SHA512: b48f4520fac795e70ec511b97a4be9b19396b111e62140566a1e23175fff950d43ae42ec8bd4e0fd85729c9d62586ff193c6990f896cca1a9d0c89244338fb82
-Description: VFlow 三合一多任务后台，设置面板右上角可实时切换三种样式：双排 5.0 网格、时间线交错瀑布流、胶囊双卡预览。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64 + arm64e）两个版本。
-Name: VFlow 三合一后台
+Filename: debs/com.vflow.tweak_4.50.0_iphoneos-arm64e.deb
+Size: 37424
+MD5sum: ef5d380bf7130e11ae49e04669980fd7
+SHA1: c8861f2a176f33dc79d2756d93f22a7131606d9f
+SHA256: 17604b50ebd25799f6dcaad2695274b06ce5ec3f7e37dbc1b8ab769e643ae3b2
+SHA512: 7932f4ee779109249d1b0cc010dcf3dfa907e0c0b0b74624faae70bd708293ead98e841cf71dac6ade91f2328b27df25d79faeb02b2b625c68a4a316df99cfe0
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角实时显示内存。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
 Author: 大飞鱼
 
 Package: com.vflow.tweak
 Architecture: iphoneos-arm64
-Version: 6.3.3
+Version: 5.0
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 228
+Installed-Size: 128
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
-Filename: debs/com.vflow.tweak_6.3.3_iphoneos-arm64.deb
-Size: 79304
-MD5sum: 42742c8cb181936183ec4be984a4dc92
-SHA1: a89d1325e456c03f4180ee6ae8a88ee077d492a1
-SHA256: 552c4b188d043dc242d8630bc51cd7982911ea5ffdc3b7756a347f72d0d93bef
-SHA512: bcfa182b35044bd94f868e36a051d4971303437ae3495b39be2f12c00b316d1355de775e33fce5e37e6f5726e6b4792f52094028b380532d60eaff6741f2ac87
-Description: VFlow 6.3.3：修复横屏下双排 5.0、时间线、胶囊删除单张卡片时，宿主手势与卡片手势重复收到结束回调导致同排/相邻第二张卡也被删除的问题；仅收紧手势所有权判定，布局和其他逻辑不变。提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Filename: debs/com.vflow.tweak_5.0_iphoneos-arm64.deb
+Size: 34246
+MD5sum: 268c5178c1e37e12d46b978cd25d3a21
+SHA1: b49202e826ca561f1bbfb8362cc06b79b77a18a9
+SHA256: 5efb1454941d6ea7cf88fa97a1c50cf1e9baffc2e1f56e33660419b3c94389d5
+SHA512: 927b76d680471607cc4678b3a6e1b9aef35205cd77c3c1c5e28f79d3868f355ca94c2e59da6ea790380db0363ca664671854c2bc666db603676a5cab89476777
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角齿轮可设置内存文字与清空按钮开关。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64e
+Version: 5.0
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 128
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_5.0_iphoneos-arm64e.deb
+Size: 34612
+MD5sum: ad89fdeb39d969407064cfede78c8894
+SHA1: cc16beea02625ab7bf884f1cf8c83f4a6ea7eef1
+SHA256: bdea3ab86c4d121c4e8f500468c0b3b2fca882003966134a47fc05a1fda37f61
+SHA512: f84b9a5e4ac480b42999f130b7da6ffb1fe71dc945d8fb6c79d4ec33562114a74b2eaecf21f1460526258ce457d6b3a25b1a5d5d4beb9b59c4ecda708a55e1b4
+Description: 让 iPhone 的多任务后台显示为双列网格（类似 iPad 调度中心）：卡片按原比例排列，上下滑动浏览，左右滑动删除卡片，底部一键清空后台，右上角齿轮可设置内存文字与清空按钮开关。点击卡片使用系统原生放大动画进入 App；点空白或 Home 键时，在 App 内返回当前 App（原生卡片放大动画），在桌面时以回到桌面的缩小淡出动画消失。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Name: 双排后台
+Author: 大飞鱼
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64
+Version: 6.1
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 196
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_6.1_iphoneos-arm64.deb
+Size: 63910
+MD5sum: 980aa5266022d0240e0d2563d8a668e6
+SHA1: eef83c595a9f3138f7877c3074f8e0d30fbbf4fb
+SHA256: dddf608411bec51bddad2bb618b879a0333c7fd7ee0b0ce515fb0fb2a96055d5
+SHA512: ef3d8a2ec95e97714c561ad3f46c50cf4a7ab15cb1243c22715f3d4cafa0150708d7ef4e6bd0bb253bc3228acd31e2ebe962f19ae5d2edd4f92bc20d4c601124
+Description: VFlow 三合一多任务后台，设置面板右上角可实时切换三种样式：双排 5.0 网格、时间线交错瀑布流、胶囊双卡预览。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
 Name: VFlow 三合一后台
 Author: 大飞鱼
 
 Package: com.vflow.tweak
 Architecture: iphoneos-arm64e
-Version: 6.3.3
+Version: 6.1
 Section: Tweaks
 Maintainer: 大飞鱼
-Installed-Size: 228
+Installed-Size: 196
 Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
-Filename: debs/com.vflow.tweak_6.3.3_iphoneos-arm64e.deb
-Size: 80102
-MD5sum: 9f423fb19f2e6318f1bc9d64647d9499
-SHA1: 9183afb7af2ca655432dca132b0d949ef0c4d58e
-SHA256: a48d35919b936201884760ca5895956aeaa17a87b3ee4b7f7746260626007181
-SHA512: 03714bee58ae2b4e9226385c63f1ed9dfab9aee3856c9b950707a29af7813ed2b06f7575e0c3f1b8ebe3352f04b5c2f082baf61b5dce28014717e1f8192394a3
-Description: VFlow 6.3.3：修复横屏下双排 5.0、时间线、胶囊删除单张卡片时，宿主手势与卡片手势重复收到结束回调导致同排/相邻第二张卡也被删除的问题；仅收紧手势所有权判定，布局和其他逻辑不变。提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
+Filename: debs/com.vflow.tweak_6.1_iphoneos-arm64e.deb
+Size: 64418
+MD5sum: 98681146cb4c2238f4376e5cc0f7d729
+SHA1: 9340939e2bb832af02bf6a98a26510956b8da8a5
+SHA256: f244a77cdbe50b6876cad227f7a8c1945f753037380a0498e8cac79c4006685b
+SHA512: 141eaf8875c31f6f68c59f3784bd7c23983e7e3fb668fd7aedc8b195d0fcb294e2e62037e8de19bf191cbc39fb70aef35035d4d00b6f207b505ba8147621bf84
+Description: VFlow 三合一多任务后台，设置面板右上角可实时切换三种样式：双排 5.0 网格、时间线交错瀑布流、胶囊双卡预览。支持 iOS 15.0–17.3.1，提供 RootHide（arm64e）与 Rootless（arm64）两个版本。
 Name: VFlow 三合一后台
 Author: 大飞鱼
 
@@ -611,44 +763,3 @@ Description: 调节控制中心空白部分以及隐藏状态栏（rootless / Do
 Author: smokin1337
 Name: FUGap控制中心间距-rootless
 
-Package: com.dafeiyu.keyrail
-Name: KeyRail NG
-Version: 3.2.22
-Architecture: iphoneos-arm64
-Section: Tweaks
-Maintainer: 大飞鱼
-Author: 大飞鱼
-Installed-Size: 772
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.dafeiyu.keybar
-Replaces: com.dafeiyu.keybar
-Description: KeyRail NG 键盘快捷工具条：一体化 Dock、更多菜单、动作排序删除与跨 App 配置同步。
- 3.2.22 新增深色软件包图标；3.2.21 修复只读文本选择会话误注入工具条的问题，并包含锁屏/前后台恢复加固。
-Icon: https://3449919932.github.io/icons/KeyRailNG.png
-Filename: debs/com.dafeiyu.keyrail_3.2.22_iphoneos-arm64.deb
-Size: 239708
-MD5sum: 8a99040345f43a28958a12cf1b7d7499
-SHA1: 2cfba6c4812338d7dfabfaf4895e640a47848c32
-SHA256: 588f1cf633422fa820df7273d85e111485a0fb6846dcdff4763efdf559c9fd58
-SHA512: 03f98c328704d3c95829594a306f7a5390a244bc549000165400a402bdd00db4f565b5b2ffcb97d653d1b4930a6f1cbe4e8cbbaf6541720953640c868779fd4d
-
-Package: com.dafeiyu.keyrail
-Name: KeyRail NG
-Version: 3.2.22
-Architecture: iphoneos-arm64e
-Section: Tweaks
-Maintainer: 大飞鱼
-Author: 大飞鱼
-Installed-Size: 772
-Depends: mobilesubstrate, preferenceloader
-Conflicts: com.dafeiyu.keybar
-Replaces: com.dafeiyu.keybar
-Description: KeyRail NG 键盘快捷工具条：一体化 Dock、更多菜单、动作排序删除与跨 App 配置同步。
- 3.2.22 新增深色软件包图标；3.2.21 修复只读文本选择会话误注入工具条的问题，并包含锁屏/前后台恢复加固。
-Icon: https://3449919932.github.io/icons/KeyRailNG.png
-Filename: debs/com.dafeiyu.keyrail_3.2.22_iphoneos-arm64e.deb
-Size: 239428
-MD5sum: 53d1c1c9b2ab172559d8a90f68efe9f4
-SHA1: 6e909def9876e7e34b78a7953cacc9bd9f456417
-SHA256: f490e5c6511a3914f623fe10e1969bc800a7911f92049b597dd3391f23ea7db8
-SHA512: fdfd025dddd3865427a9451a2cfb2fe2f34660124b84f9a27e527792cb6b91b993287af1cd3e8f678e7fd61c06126a4368d54013d480fcc2bd8d60cea8efe6dc
