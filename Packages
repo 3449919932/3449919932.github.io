@@ -670,6 +670,42 @@ Description: VFlow 6.3.3：修复横屏下双排 5.0、时间线、胶囊删除�
 Name: VFlow 三合一后台
 Author: 大飞鱼
 
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64
+Version: 6.4.11
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 320
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_6.4.11_iphoneos-arm64.deb
+Size: 153334
+MD5sum: 8e4cb274e55076dfd8a9c2c32e3dc3bd
+SHA1: c5cfb7ddbd73eeb8d33de30daacb8f058f42d20e
+SHA256: c2adaa2794de8bb3a68aa04a13c10d04f4146b9ca46370532d6b116d748e6b99
+SHA512: 0d502ba5b6336f545aad9bed7bc6d6e149abda742c6a9075a94680265b97b9bd8ff4a32c5e9a81f2ce3157b35d630b496e7e5c60b181135e74c71491c91a781f
+Description: VFlow 6.4.11：修复 6.4.9 卡片恢复在应用前台误触发导致 HUD 悬浮在应用上的问题；恢复条件增加 switcher 可见校验；软件包图标改为 Sileo 兼容的 HTTPS 图标并保留本地图标文件。
+Name: VFlow 三合一后台
+Author: 大飞鱼
+Icon: https://aka.doubaocdn.com/s/vYjYEBUTXA
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64e
+Version: 6.4.11
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 336
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_6.4.11_iphoneos-arm64e.deb
+Size: 154520
+MD5sum: 12adc00347a05a13901ed9f121d180b7
+SHA1: 607984fe398ab533883e5dcfa0065d8e6a4a3895
+SHA256: 7902df8ea50e3a69b1522d65bd050eabcd8b1d75c6f946f4837e77aefd2cab3e
+SHA512: 65f8170e24d3c4cfed71d1d66eb57af5d752a20ff47c18ea6a5d7243e1f9be34c474d3683abee9982e945740c4cb773450e5eb0a98c64d4ad59d91891673bc38
+Description: VFlow 6.4.11：修复 6.4.9 卡片恢复在应用前台误触发导致 HUD 悬浮在应用上的问题；恢复条件增加 switcher 可见校验；软件包图标改为 Sileo 兼容的 HTTPS 图标并保留本地图标文件。
+Name: VFlow 三合一后台
+Author: 大飞鱼
+Icon: https://aka.doubaocdn.com/s/vYjYEBUTXA
+
 Package: com.llld.fugap
 Architecture: iphoneos-arm64
 Version: 2.2.4-1
