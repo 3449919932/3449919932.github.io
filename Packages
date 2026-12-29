@@ -706,6 +706,42 @@ Name: VFlow 三合一后台
 Author: 大飞鱼
 Icon: https://aka.doubaocdn.com/s/vYjYEBUTXA
 
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64
+Version: 7.1.9
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_7.1.9_iphoneos-arm64.deb
+Size: 166854
+MD5sum: 4e2fd9a0b1840baaa78f1fa0d08761eb
+SHA1: cf3396b71521cb25f1a1bb8a0ee4bd59f80e5ae9
+SHA256: a224750347a21acc706f30b547d94ef48f60fc52583d936e33f264a2e77d2d18
+SHA512: 9307e9e61d3a2ca730b92cde1ad32d2d436110a1449b533e0571fd25bc526392ccf9222d018c56d093fed8105548c4db838c2e47e089b03444bbf559954c4b71
+Description: VFlow 7.1.9 性能优化版：局部卡片渲染 + 呼出同步链合并 + 主题幂等 + 胶囊快照按屏幕尺寸捕获 + 系统主题采样按壁纸版本缓存；Arm 阶段桌面滚动不再误呼出；模式切换去掉重复布局并保持背景连续；胶囊揭示检测加 0.60s 上限兜底；上滑松手即与卡片同步淡出背景和控件；退出桌面时不再强制显露 switcher 残卡。
+Name: VFlow 三合一后台
+Author: 大飞鱼
+Icon: https://aka.doubaocdn.com/s/vYjYEBUTXA
+
+Package: com.vflow.tweak
+Architecture: iphoneos-arm64e
+Version: 7.1.9
+Section: Tweaks
+Maintainer: 大飞鱼
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<= 17.3.1)
+Filename: debs/com.vflow.tweak_7.1.9_iphoneos-arm64e.deb
+Size: 167964
+MD5sum: f9d2b2a7f5bc92b7613d2f6cac07ccf8
+SHA1: 5c0112edfa40d91f4f857fc61acfd2131a048a08
+SHA256: 455ef4d28c5701ba9b6ce665a330b19be01af5c36d71d9d6313c23516c561dca
+SHA512: 3dc3543063840f4ff85316e38cc8ba3c6f2d0454d795ba9fe1bc56dcd9369205abc8ae01a850aab5380906f6553fa16103c71fbe764ada35fb9836a9dc6feeff
+Description: VFlow 7.1.9 性能优化版：局部卡片渲染 + 呼出同步链合并 + 主题幂等 + 胶囊快照按屏幕尺寸捕获 + 系统主题采样按壁纸版本缓存；Arm 阶段桌面滚动不再误呼出；模式切换去掉重复布局并保持背景连续；胶囊揭示检测加 0.60s 上限兜底；上滑松手即与卡片同步淡出背景和控件；退出桌面时不再强制显露 switcher 残卡。
+Name: VFlow 三合一后台
+Author: 大飞鱼
+Icon: https://aka.doubaocdn.com/s/vYjYEBUTXA
+
 Package: com.llld.fugap
 Architecture: iphoneos-arm64
 Version: 2.2.4-1
